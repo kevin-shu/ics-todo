@@ -1643,7 +1643,7 @@
   "summary": "Submit your answer sheet for Written Assignment No.2 as a PDF file."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28406": {
-  "updated_at": "2026-11-28T06:55:26Z",
+  "updated_at": "2026-11-29T01:35:58Z",
   "kind": "page",
   "course": "LD",
   "title": "SESSION 9 | Systems Thinking: Seeing the Bigger Picture",
@@ -1651,18 +1651,18 @@
    {
     "title": "Prep: Session 9 1127 pre.pdf",
     "type": "prep",
-    "due": null,
+    "due": "2026-11-27T00:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/files/139489",
-    "summary": "Review the pre-session materials before class.",
-    "note": ""
+    "summary": "Review the pre-session material for Session 9 on systems thinking.",
+    "note": "time TBD"
    },
    {
     "title": "Prep: Session 9 Part 2 GD",
     "type": "prep",
-    "due": null,
+    "due": "2026-11-27T00:00:00+09:00",
     "url": "https://docs.google.com/presentation/d/1ituHSxEwvkGM6GZ7HeWvQxFyfozYNjhtEiCXOjclGXo/edit?usp=sharing",
-    "summary": "Review the Part 2 pre-session slides before class.",
-    "note": ""
+    "summary": "Review the pre-session Part 2 material for Session 9 on systems thinking.",
+    "note": "time TBD"
    }
   ]
  },
@@ -1848,7 +1848,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9960": {
-  "updated_at": "2026-11-28T08:26:07Z",
+  "updated_at": "2026-11-29T07:09:08Z",
   "kind": "canvas_item",
   "course": "IW",
   "title": "[F 26-27] IW 10 Post-session assignment",
