@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-11-29T10:10:32+00:00",
+ "generated_at": "2026-11-30T10:10:57+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9935",
-   "course": "IW",
-   "title": "[F 26-27] IW 8 Post-session assignment",
-   "type": "assignment",
-   "due": "2026-11-15T14:59:59Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9935",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-12T10:11:13+00:00"
-  },
   {
    "id": "canvas:assignment:9938",
    "course": "DAB",
@@ -231,6 +220,17 @@
    "source": "canvas",
    "summary": "Submit your answer sheet for Written Assignment No.2 as a PDF file.",
    "first_seen": "2026-11-22T10:10:04+00:00"
+  },
+  {
+   "id": "canvas:assignment:9985",
+   "course": "DAB",
+   "title": "Store24 (A) Online Poll",
+   "type": "assignment",
+   "due": "2026-12-02T22:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-30T10:10:57+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1267/modules/items/27930#packwinterclothingandbringtowelsforthekaruizawaretreat",
@@ -1549,18 +1549,18 @@
    "first_seen": "2026-11-23T10:10:54+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28359#prepdigitalizationatsiemenshbscase717428",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28359#prephbscasedigitalizationatsiemens",
    "course": "TOM",
-   "title": "Prep: Digitalization at Siemens (HBS Case 717-428)",
+   "title": "Prep: HBS Case – Digitalization at Siemens",
    "type": "prep",
    "due": "2026-11-30T12:45:00+09:00",
    "url": null,
-   "summary": "Read the Siemens case and prepare to discuss its digital transformation.",
+   "summary": "Read the Digitalization at Siemens case and prepare to discuss the questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28359",
    "source_title": " SESSION 8 | Digitalization at Siemens | November 30 (12:45-14:45)",
    "note": "",
    "source": "page",
-   "first_seen": "2026-11-17T10:11:48+00:00"
+   "first_seen": "2026-11-30T10:10:57+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28359#prepenterprisearchitectureasastrategy",
@@ -1569,7 +1569,7 @@
    "type": "prep",
    "due": "2026-11-30T12:45:00+09:00",
    "url": null,
-   "summary": "Optional recommended reading on enterprise architecture as a strategy.",
+   "summary": "Optionally read Enterprise Architecture as a Strategy as recommended reading.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28359",
    "source_title": " SESSION 8 | Digitalization at Siemens | November 30 (12:45-14:45)",
    "note": "optional",
@@ -1969,18 +1969,18 @@
    "first_seen": "2026-11-26T10:10:43+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493#prepcasegoodbellyusingstatisticstojustifythemarketingexpensew92t52",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493#prepcasegoodbellyusingstatisticstojustifythemarketingexpense",
    "course": "DAB",
-   "title": "Prep: Case – GoodBelly: Using Statistics to Justify the Marketing Expense (W92T52)",
+   "title": "Prep: Case – GoodBelly: Using Statistics to Justify the Marketing Expense",
    "type": "prep",
    "due": "2026-11-30T09:45:00+09:00",
    "url": null,
-   "summary": "Read the GoodBelly case on using statistics to justify marketing expense.",
+   "summary": "Read the case on using statistics to justify GoodBelly's marketing expense.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493",
    "source_title": "SESSION 8 | Regression Analysis | GoodBelly",
    "note": "",
    "source": "page",
-   "first_seen": "2026-11-26T10:10:43+00:00"
+   "first_seen": "2026-11-30T10:10:57+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493#prepgoodbellyspreadsheetgoodbellyxlsx",
@@ -1989,7 +1989,7 @@
    "type": "prep",
    "due": "2026-11-30T09:45:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/139859",
-   "summary": "Download and review the GoodBelly regression dataset.",
+   "summary": "Review the GoodBelly spreadsheet and use the Regression Data sheet for analysis.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493",
    "source_title": "SESSION 8 | Regression Analysis | GoodBelly",
    "note": "",
@@ -1999,11 +1999,11 @@
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493#prephbiquantitativemethodsmultipleregressionmodule",
    "course": "DAB",
-   "title": "Prep: HBI Quantitative Methods – Multiple Regression module",
+   "title": "Prep: HBI Quantitative Methods – Multiple Regression Module",
    "type": "prep",
    "due": "2026-11-30T09:45:00+09:00",
    "url": null,
-   "summary": "Review the Multiple Regression module of the online course.",
+   "summary": "Review the Multiple Regression module of the HBI Quantitative Methods online course.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493",
    "source_title": "SESSION 8 | Regression Analysis | GoodBelly",
    "note": "",
@@ -2065,6 +2065,45 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-11-27T10:10:32+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494#prepcasestore24a",
+   "course": "DAB",
+   "title": "Prep: Case – Store24 (A)",
+   "type": "prep",
+   "due": "2026-12-03T09:45:00+09:00",
+   "url": null,
+   "summary": "Read the Store24 (A) case before class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494",
+   "source_title": "SESSION 9 | Regression Analysis | Store24 (A)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-11-30T10:10:57+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494#prepstore24datastore24axlsx",
+   "course": "DAB",
+   "title": "Prep: Store 24 Data (Store24A.xlsx)",
+   "type": "prep",
+   "due": "2026-12-03T09:45:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134110",
+   "summary": "Review the Store24 (A) data spreadsheet for regression analysis.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494",
+   "source_title": "SESSION 9 | Regression Analysis | Store24 (A)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-11-30T10:10:57+00:00"
+  },
+  {
+   "id": "canvas:assignment:9935",
+   "course": "IW",
+   "title": "[F 26-27] IW 8 Post-session assignment",
+   "type": "assignment",
+   "due": "2026-11-15T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9935",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-12T10:11:13+00:00"
   },
   {
    "id": "canvas:assignment:9912",

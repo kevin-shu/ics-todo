@@ -677,7 +677,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules": {
-  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |",
+  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |\n| 9 | 2026-12-03 | THU | 09:45-11:45 |",
   "kind": "page",
   "course": "DAB",
   "title": "Module outline",
@@ -1208,13 +1208,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9935": {
-  "updated_at": "2026-11-23T23:00:49Z",
-  "kind": "canvas_item",
-  "course": "IW",
-  "title": "[F 26-27] IW 8 Post-session assignment",
-  "summary": ""
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6305": {
   "updated_at": "d41d8cd98f00b204e9800998ecf8427e",
   "kind": "canvas_item",
@@ -1409,17 +1402,17 @@
   "items": []
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28359": {
-  "updated_at": "2026-11-18T07:27:34Z",
+  "updated_at": "2026-11-30T05:47:47Z",
   "kind": "page",
   "course": "TOM",
   "title": " SESSION 8 | Digitalization at Siemens | November 30 (12:45-14:45)",
   "items": [
    {
-    "title": "Prep: Digitalization at Siemens (HBS Case 717-428)",
+    "title": "Prep: HBS Case – Digitalization at Siemens",
     "type": "prep",
     "due": "2026-11-30T12:45:00+09:00",
     "url": null,
-    "summary": "Read the Siemens case and prepare to discuss its digital transformation.",
+    "summary": "Read the Digitalization at Siemens case and prepare to discuss the questions.",
     "note": ""
    },
    {
@@ -1427,7 +1420,7 @@
     "type": "prep",
     "due": "2026-11-30T12:45:00+09:00",
     "url": null,
-    "summary": "Optional recommended reading on enterprise architecture as a strategy.",
+    "summary": "Optionally read Enterprise Architecture as a Strategy as recommended reading.",
     "note": "optional"
    }
   ]
@@ -1848,14 +1841,14 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9960": {
-  "updated_at": "2026-11-29T07:09:08Z",
+  "updated_at": "2026-11-29T14:46:36Z",
   "kind": "canvas_item",
   "course": "IW",
   "title": "[F 26-27] IW 10 Post-session assignment",
   "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9963": {
-  "updated_at": "2026-11-26T06:07:01Z",
+  "updated_at": "2026-11-29T23:48:11Z",
   "kind": "canvas_item",
   "course": "DAB",
   "title": "GoodBelly Online Poll",
@@ -1893,17 +1886,17 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493": {
-  "updated_at": "2026-11-26T06:08:10Z",
+  "updated_at": "2026-11-30T03:07:30Z",
   "kind": "page",
   "course": "DAB",
   "title": "SESSION 8 | Regression Analysis | GoodBelly",
   "items": [
    {
-    "title": "Prep: Case – GoodBelly: Using Statistics to Justify the Marketing Expense (W92T52)",
+    "title": "Prep: Case – GoodBelly: Using Statistics to Justify the Marketing Expense",
     "type": "prep",
     "due": "2026-11-30T09:45:00+09:00",
     "url": null,
-    "summary": "Read the GoodBelly case on using statistics to justify marketing expense.",
+    "summary": "Read the case on using statistics to justify GoodBelly's marketing expense.",
     "note": ""
    },
    {
@@ -1911,15 +1904,15 @@
     "type": "prep",
     "due": "2026-11-30T09:45:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/139859",
-    "summary": "Download and review the GoodBelly regression dataset.",
+    "summary": "Review the GoodBelly spreadsheet and use the Regression Data sheet for analysis.",
     "note": ""
    },
    {
-    "title": "Prep: HBI Quantitative Methods – Multiple Regression module",
+    "title": "Prep: HBI Quantitative Methods – Multiple Regression Module",
     "type": "prep",
     "due": "2026-11-30T09:45:00+09:00",
     "url": null,
-    "summary": "Review the Multiple Regression module of the online course.",
+    "summary": "Review the Multiple Regression module of the HBI Quantitative Methods online course.",
     "note": ""
    },
    {
@@ -1927,7 +1920,7 @@
     "type": "assignment",
     "due": "2026-11-30T07:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9963",
-    "summary": "Submit the online poll about the GoodBelly case.",
+    "summary": "Complete the GoodBelly online poll before 7:00 a.m. on November 30.",
     "note": ""
    }
   ]
@@ -1983,6 +1976,53 @@
     "due": "2026-12-04T09:45:00+09:00",
     "url": null,
     "summary": "Read the Alphabet case and prepare the discussion questions.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985": {
+  "updated_at": "2026-11-30T06:29:56Z",
+  "kind": "canvas_item",
+  "course": "DAB",
+  "title": "Store24 (A) Online Poll",
+  "summary": ""
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494": {
+  "updated_at": "2026-11-30T06:31:29Z",
+  "kind": "page",
+  "course": "DAB",
+  "title": "SESSION 9 | Regression Analysis | Store24 (A)",
+  "items": [
+   {
+    "title": "Prep: Case – Store24 (A)",
+    "type": "prep",
+    "due": "2026-12-03T09:45:00+09:00",
+    "url": null,
+    "summary": "Read the Store24 (A) case before class.",
+    "note": ""
+   },
+   {
+    "title": "Prep: Store 24 Data (Store24A.xlsx)",
+    "type": "prep",
+    "due": "2026-12-03T09:45:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134110",
+    "summary": "Review the Store24 (A) data spreadsheet for regression analysis.",
+    "note": ""
+   },
+   {
+    "title": "Prep: HBI Quantitative Methods – Multiple Regression Module",
+    "type": "prep",
+    "due": "2026-12-03T09:45:00+09:00",
+    "url": null,
+    "summary": "Preview the Multiple Regression module of the HBI Quantitative Methods online course.",
+    "note": ""
+   },
+   {
+    "title": "Store24 (A) Online Poll",
+    "type": "assignment",
+    "due": "2026-12-03T07:00:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985",
+    "summary": "Complete the Store24 (A) online poll before 7:00 a.m. on December 3.",
     "note": ""
    }
   ]
