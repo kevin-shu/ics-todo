@@ -677,7 +677,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules": {
-  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |\n| 9 | 2026-12-03 | THU | 09:45-11:45 |",
+  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |\n| 9 | 2026-12-03 | THU | 09:45-11:45 |\n| 10 | 2026-12-07 | MON | 09:45-11:45 |",
   "kind": "page",
   "course": "DAB",
   "title": "Module outline",
@@ -852,7 +852,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1380/modules": {
-  "updated_at": "MODULE 1 | INTRODUCTION | November 5 \nMODULE 2 | PROCESS ANALYSIS | November 9~23\nMODULE 3 | OPERATING MODELS | November 26~December 3\nMODULE 4 | OPERATIONS SCOPE & STRUCTURE\n| FINAL EXAMINATION | 2026-12-17 | THU | 09:00 - 13:00",
+  "updated_at": "MODULE 1 | INTRODUCTION | November 5 \nMODULE 2 | PROCESS ANALYSIS | November 9~23\nMODULE 3 | OPERATING MODELS | November 26~December 3\n| FINAL EXAMINATION | 2026-12-17 | THU | 09:00 - 13:00",
   "kind": "page",
   "course": "TOM",
   "title": "Module outline",
@@ -862,7 +862,7 @@
     "type": "exam",
     "due": "2026-12-17T09:00:00+09:00",
     "url": null,
-    "summary": "Take the final examination for the course.",
+    "summary": "Take the final examination.",
     "note": ""
    }
   ]
@@ -1107,13 +1107,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9934": {
-  "updated_at": "2026-11-17T00:00:57Z",
-  "kind": "canvas_item",
-  "course": "ST",
-  "title": "Group Assignment 1: Company background",
-  "summary": "Submit group answers on company's industry, competitors, suppliers, buyers, and substitutes."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9928": {
   "updated_at": "2026-11-11T11:41:34Z",
   "kind": "canvas_item",
@@ -1270,13 +1263,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9938": {
-  "updated_at": "2026-11-23T03:36:26Z",
-  "kind": "canvas_item",
-  "course": "DAB",
-  "title": "Midterm Examination",
-  "summary": "Take the midterm exam based on the Kotobuki Udon case."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9939": {
   "updated_at": "2026-11-18T23:58:00Z",
   "kind": "canvas_item",
@@ -1426,17 +1412,25 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360": {
-  "updated_at": "2026-11-18T07:27:42Z",
+  "updated_at": "2026-12-01T04:34:21Z",
   "kind": "page",
   "course": "TOM",
   "title": "SESSION 9 | Applying Data Science and Analytics at P&G | December 3 (12:45-14:45)",
   "items": [
    {
+    "title": "Prep: Unilever × Google Cloud Press Release",
+    "type": "prep",
+    "due": "2026-12-03T12:45:00+09:00",
+    "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/google-cloud-partnership-pioneers-next-generation-of-consumer-goods-technologies/",
+    "summary": "Read about Unilever's partnership with Google Cloud and its ordering apps for small shops.",
+    "note": ""
+   },
+   {
     "title": "Prep: Harvard Business School Case 121-006",
     "type": "prep",
     "due": "2026-12-03T12:45:00+09:00",
     "url": null,
-    "summary": "Read the P&G case and prepare to discuss its data science adoption.",
+    "summary": "Read the HBS case on P&G's use of data science and analytics.",
     "note": ""
    },
    {
@@ -1444,7 +1438,7 @@
     "type": "prep",
     "due": "2026-12-03T12:45:00+09:00",
     "url": null,
-    "summary": "Optional recommended reading on enterprise architecture as a strategy.",
+    "summary": "Optionally read about enterprise architecture as a strategy.",
     "note": "optional"
    }
   ]
@@ -1777,7 +1771,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28446": {
-  "updated_at": "2026-11-27T17:25:10Z",
+  "updated_at": "2026-12-01T09:34:27Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 8 | Financial Projections II (Flash Memory 2)",
@@ -1787,7 +1781,7 @@
     "type": "prep",
     "due": "2026-12-01T12:45:00+09:00",
     "url": null,
-    "summary": "Read the case Flash Memory, Inc. before class.",
+    "summary": "Read the case and prepare forecasted financial statements per the assignment questions.",
     "note": ""
    },
    {
@@ -1795,47 +1789,7 @@
     "type": "prep",
     "due": "2026-12-01T12:45:00+09:00",
     "url": null,
-    "summary": "Read BMAE Chapter 30 before class.",
-    "note": ""
-   },
-   {
-    "title": "Flash Memory, Inc. financial projections assignment",
-    "type": "assignment",
-    "due": "2026-12-01T12:45:00+09:00",
-    "url": null,
-    "summary": "Prepare forecasted financial statements and answer the case questions.",
-    "note": ""
-   }
-  ]
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28447": {
-  "updated_at": "2026-11-24T03:09:47Z",
-  "kind": "page",
-  "course": "CF",
-  "title": "SESSION 9 | Financial Projections III (Jones Electrical Distribution)",
-  "items": [
-   {
-    "title": "Prep: Case – Jones Electrical Distribution",
-    "type": "prep",
-    "due": "2026-12-04T12:45:00+09:00",
-    "url": null,
-    "summary": "Read the case and prepare to answer the discussion questions.",
-    "note": ""
-   },
-   {
-    "title": "Bring PC with completed worksheets to class",
-    "type": "task",
-    "due": "2026-12-04T12:45:00+09:00",
-    "url": null,
-    "summary": "Bring your PC with completed worksheets to the session.",
-    "note": ""
-   },
-   {
-    "title": "Jones Electrical Distribution Financial Projections Exercise",
-    "type": "assignment",
-    "due": "2026-12-04T12:45:00+09:00",
-    "url": null,
-    "summary": "Compile projected income statements and balance sheets for Jones Electrical Distribution.",
+    "summary": "Read Chapter 30 of the BMAE textbook.",
     "note": ""
    }
   ]
@@ -1926,25 +1880,25 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28335": {
-  "updated_at": "2026-11-26T00:18:14Z",
+  "updated_at": "2026-12-01T05:00:09Z",
   "kind": "page",
   "course": "ST",
   "title": "7 | 2026-12-01 TUE | 0945-1145 | Strategic Change",
   "items": [
    {
-    "title": "Prep: Grant Chapter 8 – Industry Evolution and Strategic Change",
+    "title": "Prep: Grant, Chapter 8 – Industry Evolution and Strategic Change",
     "type": "prep",
     "due": "2026-12-01T09:45:00+09:00",
     "url": null,
-    "summary": "Read Chapter 8 on industry evolution and strategic change.",
+    "summary": "Read Chapter 8 of the Grant textbook on industry evolution and strategic change.",
     "note": ""
    },
    {
-    "title": "Prep: Eastman Kodak Case",
+    "title": "Prep: Eastman Kodak Case (in Grant textbook)",
     "type": "prep",
     "due": "2026-12-01T09:45:00+09:00",
     "url": null,
-    "summary": "Read the Eastman Kodak case in the textbook.",
+    "summary": "Read the Eastman Kodak case in the Grant textbook.",
     "note": ""
    }
   ]
@@ -1988,7 +1942,7 @@
   "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494": {
-  "updated_at": "2026-11-30T06:31:29Z",
+  "updated_at": "2026-12-01T07:42:40Z",
   "kind": "page",
   "course": "DAB",
   "title": "SESSION 9 | Regression Analysis | Store24 (A)",
@@ -2002,11 +1956,11 @@
     "note": ""
    },
    {
-    "title": "Prep: Store 24 Data (Store24A.xlsx)",
+    "title": "Prep: Store24 Data (Store24A.xlsx)",
     "type": "prep",
     "due": "2026-12-03T09:45:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134110",
-    "summary": "Review the Store24 (A) data spreadsheet for regression analysis.",
+    "summary": "Review the Store24 (A) data file for the regression analysis.",
     "note": ""
    },
    {
@@ -2014,7 +1968,7 @@
     "type": "prep",
     "due": "2026-12-03T09:45:00+09:00",
     "url": null,
-    "summary": "Preview the Multiple Regression module of the HBI Quantitative Methods online course.",
+    "summary": "Complete the Multiple Regression module of the HBI Quantitative Methods online course.",
     "note": ""
    },
    {
@@ -2022,7 +1976,46 @@
     "type": "assignment",
     "due": "2026-12-03T07:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985",
-    "summary": "Complete the Store24 (A) online poll before 7:00 a.m. on December 3.",
+    "summary": "Complete the online poll about the Store24 (A) case before class.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986": {
+  "updated_at": "2026-12-01T01:27:56Z",
+  "kind": "canvas_item",
+  "course": "DAB",
+  "title": "Edgcomb Metal (A) Online Poll",
+  "summary": ""
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542": {
+  "updated_at": "2026-12-01T01:28:51Z",
+  "kind": "page",
+  "course": "DAB",
+  "title": "SESSION 10 | Regression Analysis | Edgcomb Metals (A)",
+  "items": [
+   {
+    "title": "Prep: Case – Edgcomb Metals (A)",
+    "type": "prep",
+    "due": "2026-12-07T09:45:00+09:00",
+    "url": null,
+    "summary": "Read the Edgcomb Metals (A) case before class.",
+    "note": ""
+   },
+   {
+    "title": "Prep: Edgcomb Metals Data (EdgcombMetals.xlsx)",
+    "type": "prep",
+    "due": "2026-12-07T09:45:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134114",
+    "summary": "Review the Edgcomb Metals data file for the regression analysis.",
+    "note": ""
+   },
+   {
+    "title": "Edgcomb Metals (A) Online Poll",
+    "type": "assignment",
+    "due": "2026-12-07T07:00:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986",
+    "summary": "Complete the online poll about the Edgcomb Metals (A) case before class.",
     "note": ""
    }
   ]
