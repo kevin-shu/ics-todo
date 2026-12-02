@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-01T10:11:08+00:00",
+ "generated_at": "2026-12-02T10:10:14+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9928",
-   "course": "LD",
-   "title": "Session 7  Weekly Reflection ",
-   "type": "assignment",
-   "due": "2026-11-17T14:59:59Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9928",
-   "source": "canvas",
-   "summary": "Submit the Session 7 weekly reflection by Tuesday.",
-   "first_seen": "2026-11-11T15:27:12+00:00"
-  },
   {
    "id": "canvas:quiz:6305",
    "course": "IW",
@@ -220,6 +209,17 @@
    "source": "canvas",
    "summary": "",
    "first_seen": "2026-12-01T10:11:08+00:00"
+  },
+  {
+   "id": "canvas:assignment:9916",
+   "course": "LD",
+   "title": "Session 10  Weekly Reflection",
+   "type": "assignment",
+   "due": "2026-12-08T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9916",
+   "source": "canvas",
+   "summary": "Submit weekly reflection report using the provided template by Tuesday.",
+   "first_seen": "2026-12-02T10:10:14+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1267/modules/items/27930#packwinterclothingandbringtowelsforthekaruizawaretreat",
@@ -1908,7 +1908,7 @@
    "type": "prep",
    "due": "2026-12-01T12:45:00+09:00",
    "url": null,
-   "summary": "Read Chapter 30 of the BMAE textbook.",
+   "summary": "Read Chapter 30 of BMAE.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28446",
    "source_title": "SESSION 8 | Financial Projections II (Flash Memory 2)",
    "note": "",
@@ -2034,7 +2034,7 @@
    "type": "prep",
    "due": "2026-12-03T09:45:00+09:00",
    "url": null,
-   "summary": "Read the Store24 (A) case before class.",
+   "summary": "Read the case and prepare answers to the discussion questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494",
    "source_title": "SESSION 9 | Regression Analysis | Store24 (A)",
    "note": "",
@@ -2048,7 +2048,7 @@
    "type": "prep",
    "due": "2026-12-03T09:45:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134110",
-   "summary": "Review the Store24 (A) data file for the regression analysis.",
+   "summary": "Obtain the Store24 dataset needed for the regression analysis exercise.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494",
    "source_title": "SESSION 9 | Regression Analysis | Store24 (A)",
    "note": "",
@@ -2096,6 +2096,45 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-01T10:11:08+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28447#prepcasejoneselectricaldistribution",
+   "course": "CF",
+   "title": "Prep: Case – Jones Electrical Distribution",
+   "type": "prep",
+   "due": "2026-12-04T12:45:00+09:00",
+   "url": null,
+   "summary": "Read the case and prepare answers to the discussion questions for class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28447",
+   "source_title": "SESSION 9 | Financial Projections III (Jones Electrical Distribution)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-02T10:10:14+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28447#bringlaptopwithcompletedworksheetstoclass",
+   "course": "CF",
+   "title": "Bring laptop with completed worksheets to class",
+   "type": "task",
+   "due": "2026-12-04T12:45:00+09:00",
+   "url": null,
+   "summary": "Bring your PC with completed worksheets to the session.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28447",
+   "source_title": "SESSION 9 | Financial Projections III (Jones Electrical Distribution)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-02T10:10:14+00:00"
+  },
+  {
+   "id": "canvas:assignment:9928",
+   "course": "LD",
+   "title": "Session 7  Weekly Reflection ",
+   "type": "assignment",
+   "due": "2026-11-17T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9928",
+   "source": "canvas",
+   "summary": "Submit the Session 7 weekly reflection by Tuesday.",
+   "first_seen": "2026-11-11T15:27:12+00:00"
   },
   {
    "id": "canvas:assignment:9938",

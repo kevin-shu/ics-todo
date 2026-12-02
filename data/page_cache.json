@@ -1107,13 +1107,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9928": {
-  "updated_at": "2026-11-11T11:41:34Z",
-  "kind": "canvas_item",
-  "course": "LD",
-  "title": "Session 7  Weekly Reflection ",
-  "summary": "Submit the Session 7 weekly reflection by Tuesday."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28408": {
   "updated_at": "2026-11-17T13:41:30Z",
   "kind": "page",
@@ -1555,7 +1548,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9949": {
-  "updated_at": "2026-11-22T14:51:36Z",
+  "updated_at": "2026-12-01T14:17:40Z",
   "kind": "canvas_item",
   "course": "IW",
   "title": "[F 26-27] IW 9 Post-session assignment",
@@ -1771,7 +1764,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28446": {
-  "updated_at": "2026-12-01T09:34:27Z",
+  "updated_at": "2026-12-01T17:43:41Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 8 | Financial Projections II (Flash Memory 2)",
@@ -1781,7 +1774,7 @@
     "type": "prep",
     "due": "2026-12-01T12:45:00+09:00",
     "url": null,
-    "summary": "Read the case and prepare forecasted financial statements per the assignment questions.",
+    "summary": "Read the case and prepare forecasted financial statements answering the assigned questions.",
     "note": ""
    },
    {
@@ -1789,7 +1782,7 @@
     "type": "prep",
     "due": "2026-12-01T12:45:00+09:00",
     "url": null,
-    "summary": "Read Chapter 30 of the BMAE textbook.",
+    "summary": "Read Chapter 30 of BMAE.",
     "note": ""
    }
   ]
@@ -1942,7 +1935,7 @@
   "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494": {
-  "updated_at": "2026-12-01T07:42:40Z",
+  "updated_at": "2026-12-02T04:50:13Z",
   "kind": "page",
   "course": "DAB",
   "title": "SESSION 9 | Regression Analysis | Store24 (A)",
@@ -1952,7 +1945,7 @@
     "type": "prep",
     "due": "2026-12-03T09:45:00+09:00",
     "url": null,
-    "summary": "Read the Store24 (A) case before class.",
+    "summary": "Read the case and prepare answers to the discussion questions.",
     "note": ""
    },
    {
@@ -1960,7 +1953,7 @@
     "type": "prep",
     "due": "2026-12-03T09:45:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134110",
-    "summary": "Review the Store24 (A) data file for the regression analysis.",
+    "summary": "Obtain the Store24 dataset needed for the regression analysis exercise.",
     "note": ""
    },
    {
@@ -1968,15 +1961,15 @@
     "type": "prep",
     "due": "2026-12-03T09:45:00+09:00",
     "url": null,
-    "summary": "Complete the Multiple Regression module of the HBI Quantitative Methods online course.",
+    "summary": "Read the Multiple Regression module of the HBI Quantitative Methods online course.",
     "note": ""
    },
    {
     "title": "Store24 (A) Online Poll",
-    "type": "assignment",
+    "type": "task",
     "due": "2026-12-03T07:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985",
-    "summary": "Complete the online poll about the Store24 (A) case before class.",
+    "summary": "Complete the online poll for the Store24 (A) case before class.",
     "note": ""
    }
   ]
@@ -2016,6 +2009,44 @@
     "due": "2026-12-07T07:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986",
     "summary": "Complete the online poll about the Edgcomb Metals (A) case before class.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9916": {
+  "updated_at": "2026-12-02T05:45:22Z",
+  "kind": "canvas_item",
+  "course": "LD",
+  "title": "Session 10  Weekly Reflection",
+  "summary": "Submit weekly reflection report using the provided template by Tuesday."
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28470": {
+  "updated_at": "2026-12-02T05:49:07Z",
+  "kind": "page",
+  "course": "LD",
+  "title": "SESSION 10 | Leading Across Cultures ",
+  "items": []
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28447": {
+  "updated_at": "2026-12-01T18:07:26Z",
+  "kind": "page",
+  "course": "CF",
+  "title": "SESSION 9 | Financial Projections III (Jones Electrical Distribution)",
+  "items": [
+   {
+    "title": "Prep: Case – Jones Electrical Distribution",
+    "type": "prep",
+    "due": "2026-12-04T12:45:00+09:00",
+    "url": null,
+    "summary": "Read the case and prepare answers to the discussion questions for class.",
+    "note": ""
+   },
+   {
+    "title": "Bring laptop with completed worksheets to class",
+    "type": "task",
+    "due": "2026-12-04T12:45:00+09:00",
+    "url": null,
+    "summary": "Bring your PC with completed worksheets to the session.",
     "note": ""
    }
   ]
