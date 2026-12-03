@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-02T10:10:14+00:00",
+ "generated_at": "2026-12-03T10:11:07+00:00",
  "items": [
-  {
-   "id": "canvas:quiz:6305",
-   "course": "IW",
-   "title": "[F26-27] IW Session 9 Pre-session quiz",
-   "type": "quiz",
-   "due": "2026-11-17T23:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6305",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-12T10:11:13+00:00"
-  },
   {
    "id": "canvas:assignment:9939",
    "course": "DAB",
@@ -119,7 +108,7 @@
    "due": "2026-11-29T14:59:59Z",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9951",
    "source": "canvas",
-   "summary": "Submit your answer sheet for Written Assignment No.1 as a PDF file.",
+   "summary": "Submit Written Assignment No.1 as a PDF using the provided answer sheet.",
    "first_seen": "2026-11-21T10:10:11+00:00"
   },
   {
@@ -163,7 +152,7 @@
    "due": "2026-12-01T14:59:59Z",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9915",
    "source": "canvas",
-   "summary": "Submit a weekly reflection report using the provided template.",
+   "summary": "Submit the Session 9 weekly reflection using the provided template by Tuesday.",
    "first_seen": "2026-11-27T10:10:32+00:00"
   },
   {
@@ -1412,6 +1401,20 @@
    "first_seen": "2026-11-11T15:27:12+00:00"
   },
   {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27602#session9presessionquiz",
+   "course": "IW",
+   "title": "Session 9 Pre-session quiz",
+   "type": "assignment",
+   "due": "2026-11-18T15:00:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6305",
+   "summary": "Complete and submit the pre-session quiz before the session.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27602",
+   "source_title": "WEDNESDAY 18 NOVEMBER 2026 | SESSION 9 | EVERYBODY WINS! NEGOTIATING IN WRITING",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-03T10:11:07+00:00"
+  },
+  {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27602#prepcasebackgroundpaper",
    "course": "IW",
    "title": "Prep: Case background paper",
@@ -1580,32 +1583,32 @@
    "first_seen": "2026-11-17T10:11:48+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360#prepunilevergooglecloudpressrelease",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360#prephbscase121006",
    "course": "TOM",
-   "title": "Prep: Unilever × Google Cloud Press Release",
-   "type": "prep",
-   "due": "2026-12-03T12:45:00+09:00",
-   "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/google-cloud-partnership-pioneers-next-generation-of-consumer-goods-technologies/",
-   "summary": "Read about Unilever's partnership with Google Cloud and its ordering apps for small shops.",
-   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360",
-   "source_title": "SESSION 9 | Applying Data Science and Analytics at P&G | December 3 (12:45-14:45)",
-   "note": "",
-   "source": "page",
-   "first_seen": "2026-12-01T10:11:08+00:00"
-  },
-  {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360#prepharvardbusinessschoolcase121006",
-   "course": "TOM",
-   "title": "Prep: Harvard Business School Case 121-006",
+   "title": "Prep: HBS Case 121-006",
    "type": "prep",
    "due": "2026-12-03T12:45:00+09:00",
    "url": null,
-   "summary": "Read the HBS case on P&G's use of data science and analytics.",
+   "summary": "Read Harvard Business School Case 121-006 before class.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360",
    "source_title": "SESSION 9 | Applying Data Science and Analytics at P&G | December 3 (12:45-14:45)",
    "note": "",
    "source": "page",
-   "first_seen": "2026-11-17T10:11:48+00:00"
+   "first_seen": "2026-12-03T10:11:07+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360#prepunilevergooglecloudpartnershippressrelease",
+   "course": "TOM",
+   "title": "Prep: Unilever × Google Cloud partnership press release",
+   "type": "prep",
+   "due": "2026-12-03T12:45:00+09:00",
+   "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/google-cloud-partnership-pioneers-next-generation-of-consumer-goods-technologies/",
+   "summary": "Look briefly at Unilever's Google Cloud partnership and ordering apps before class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28360",
+   "source_title": "SESSION 9 | Applying Data Science and Analytics at P&G | December 3 (12:45-14:45)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-03T10:11:07+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28452#prepcasepilgrimbankacustomerprofitability",
@@ -2034,7 +2037,7 @@
    "type": "prep",
    "due": "2026-12-03T09:45:00+09:00",
    "url": null,
-   "summary": "Read the case and prepare answers to the discussion questions.",
+   "summary": "Read the Store24 (A) case before the session.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494",
    "source_title": "SESSION 9 | Regression Analysis | Store24 (A)",
    "note": "",
@@ -2048,7 +2051,7 @@
    "type": "prep",
    "due": "2026-12-03T09:45:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134110",
-   "summary": "Obtain the Store24 dataset needed for the regression analysis exercise.",
+   "summary": "Review the Store24 data file used for the regression analysis.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494",
    "source_title": "SESSION 9 | Regression Analysis | Store24 (A)",
    "note": "",
@@ -2124,6 +2127,59 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-02T10:10:14+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28362#prephbscase604081zaraitforfastfashion",
+   "course": "TOM",
+   "title": "Prep: HBS Case 604-081 Zara: IT for Fast Fashion",
+   "type": "prep",
+   "due": "2026-12-07T12:45:00+09:00",
+   "url": null,
+   "summary": "Read the Zara: IT for Fast Fashion case before class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28362",
+   "source_title": "SESSION 10 | Supply Chain Management | Zara: IT for Fast Fashion | December 7 (12:45-14:45)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-03T10:11:07+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28362#prepoperationsandprocessmanagementrecommendedreading",
+   "course": "TOM",
+   "title": "Prep: Operations and Process Management (recommended reading)",
+   "type": "prep",
+   "due": "2026-12-07T12:45:00+09:00",
+   "url": null,
+   "summary": "Optionally read the Operations and Process Management textbook.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28362",
+   "source_title": "SESSION 10 | Supply Chain Management | Zara: IT for Fast Fashion | December 7 (12:45-14:45)",
+   "note": "optional",
+   "source": "page",
+   "first_seen": "2026-12-03T10:11:07+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28418#completetherootbeergamesimulationonhbsp",
+   "course": "TOM",
+   "title": "Complete the Root Beer Game simulation on HBSP",
+   "type": "task",
+   "due": "2026-12-06T21:00:00+09:00",
+   "url": null,
+   "summary": "Play the Root Beer Game supply chain simulation on the HBSP website before the deadline.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28418",
+   "source_title": "SESSION 11 | Simulation |  Root Beer Game | December 9 (12:45-14:45) ",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-03T10:11:07+00:00"
+  },
+  {
+   "id": "canvas:quiz:6305",
+   "course": "IW",
+   "title": "[F26-27] IW Session 9 Pre-session quiz",
+   "type": "quiz",
+   "due": "2026-11-17T23:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6305",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-12T10:11:13+00:00"
   },
   {
    "id": "canvas:assignment:9928",
