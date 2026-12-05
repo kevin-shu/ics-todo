@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:10:26+00:00",
+ "generated_at": "2026-12-05T10:09:50+00:00",
  "items": [
   {
    "id": "canvas:quiz:6307",
@@ -191,12 +191,12 @@
   {
    "id": "canvas:assignment:9916",
    "course": "LD",
-   "title": "Session 10  Weekly Reflection",
+   "title": "Session 10 Weekly Reflection",
    "type": "assignment",
    "due": "2026-12-08T14:59:59Z",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9916",
    "source": "canvas",
-   "summary": "Submit weekly reflection report using the provided template by Tuesday.",
+   "summary": "Submit the weekly reflection by Tuesday.",
    "first_seen": "2026-12-02T10:10:14+00:00"
   },
   {
@@ -1908,18 +1908,32 @@
    "first_seen": "2026-11-24T10:11:19+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27604#prep2026banishedwordslistpressrelease",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27604#preplakesuperiorstateuniversity2026banishedwordslistpressrelease",
    "course": "IW",
-   "title": "Prep: 2026 Banished Words List Press Release",
+   "title": "Prep: Lake Superior State University \"2026 Banished Words List Press Release\"",
    "type": "prep",
    "due": "2026-12-02T12:45:00+09:00",
    "url": "https://www.lssu.edu/resources/about-lssu/traditions/banishedwords/",
-   "summary": "Read the Banished Words List press release.",
+   "summary": "Read the 2026 Banished Words List press release.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27604",
    "source_title": "WEDNESDAY 2 DECEMBER 2026 | SESSION 11 | THE SELF-EDIT",
    "note": "",
    "source": "page",
-   "first_seen": "2026-11-26T10:10:43+00:00"
+   "first_seen": "2026-12-05T10:09:50+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27604#completeandsubmitsurvey",
+   "course": "IW",
+   "title": "Complete and submit Survey",
+   "type": "assignment",
+   "due": "2026-12-02T12:45:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6311",
+   "summary": "Complete and submit the survey before the session.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27604",
+   "source_title": "WEDNESDAY 2 DECEMBER 2026 | SESSION 11 | THE SELF-EDIT",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-05T10:09:50+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493#prepcasegoodbellyusingstatisticstojustifythemarketingexpense",
@@ -2048,18 +2062,18 @@
    "first_seen": "2026-11-30T10:10:57+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542#prepcaseedgcombmetalsa",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542#prepcaseedgcombmetalsauv3319",
    "course": "DAB",
-   "title": "Prep: Case – Edgcomb Metals (A)",
+   "title": "Prep: Case – Edgcomb Metals (A) (UV3319)",
    "type": "prep",
    "due": "2026-12-07T09:45:00+09:00",
    "url": null,
-   "summary": "Read the Edgcomb Metals (A) case before class.",
+   "summary": "Read the Edgcomb Metals (A) case and prepare the discussion questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542",
    "source_title": "SESSION 10 | Regression Analysis | Edgcomb Metals (A)",
    "note": "",
    "source": "page",
-   "first_seen": "2026-12-01T10:11:08+00:00"
+   "first_seen": "2026-12-05T10:09:50+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542#prepedgcombmetalsdataedgcombmetalsxlsx",
@@ -2068,7 +2082,7 @@
    "type": "prep",
    "due": "2026-12-07T09:45:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134114",
-   "summary": "Review the Edgcomb Metals data file for the regression analysis.",
+   "summary": "Download the data file needed to answer the discussion questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542",
    "source_title": "SESSION 10 | Regression Analysis | Edgcomb Metals (A)",
    "note": "",
@@ -2082,7 +2096,7 @@
    "type": "assignment",
    "due": "2026-12-07T07:00:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986",
-   "summary": "Complete the online poll about the Edgcomb Metals (A) case before class.",
+   "summary": "Submit the online poll on the Edgcomb Metals case.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542",
    "source_title": "SESSION 10 | Regression Analysis | Edgcomb Metals (A)",
    "note": "",
@@ -2172,6 +2186,20 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-04T10:10:26+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28338#prephbscaseonsony",
+   "course": "ST",
+   "title": "Prep: HBS Case on Sony",
+   "type": "prep",
+   "due": "2026-12-08T09:45:00+09:00",
+   "url": "https://hbsp.harvard.edu/import/1479227",
+   "summary": "Purchase and read the HBS case on Sony before class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28338",
+   "source_title": "9 | 2026-12-08 | TUE | 0945-1145 | Strategy Implementation",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-05T10:09:50+00:00"
   },
   {
    "id": "canvas:assignment:9939",
