@@ -1,6 +1,6 @@
 {
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules": {
-  "updated_at": "MODULE 1:LEADERSHIP DEVELOPMENT ",
+  "updated_at": "MODULE 1:LEADERSHIP DEVELOPMENT \nMODULE 2: INDIVIDUAL SESSION & FINAL ASSESSMENT",
   "kind": "page",
   "course": "LD",
   "title": "Module outline",
@@ -677,7 +677,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules": {
-  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |\n| 9 | 2026-12-03 | THU | 09:45-11:45 |\n| 10 | 2026-12-07 | MON | 09:45-11:45 |",
+  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |\n| 9 | 2026-12-03 | THU | 09:45-11:45 |\n| 10 | 2026-12-07 | MON | 09:45-11:45 |\n| 11 | 2026-12-10 | THU | 09:45-11:45 |",
   "kind": "page",
   "course": "DAB",
   "title": "Module outline",
@@ -1281,13 +1281,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1380/quizzes/6307": {
-  "updated_at": "9b7d0460f126a7398a7f430298597d66",
-  "kind": "canvas_item",
-  "course": "TOM",
-  "title": "[AY26-27] TOM Presentation Slide Submission",
-  "summary": "One team member submits the team's presentation slides."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9945": {
   "updated_at": "2026-11-19T23:44:40Z",
   "kind": "canvas_item",
@@ -1533,13 +1526,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9949": {
-  "updated_at": "2026-12-01T14:17:40Z",
-  "kind": "canvas_item",
-  "course": "IW",
-  "title": "[F 26-27] IW 9 Post-session assignment",
-  "summary": ""
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6308": {
   "updated_at": "d41d8cd98f00b204e9800998ecf8427e",
   "kind": "canvas_item",
@@ -1602,11 +1588,11 @@
   "summary": "Submit Written Assignment No.1 as a PDF using the provided answer sheet."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9952": {
-  "updated_at": "2026-11-22T06:55:44Z",
+  "updated_at": "2026-12-06T12:55:59Z",
   "kind": "canvas_item",
   "course": "CF",
   "title": "Written Assignment No.2 (Due: 23:59, December 2, Wednesday) (PDF File Only)",
-  "summary": "Submit your answer sheet for Written Assignment No.2 as a PDF file."
+  "summary": "Submit your answers to Written Assignment No.2 as a PDF file."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28406": {
   "updated_at": "2026-11-29T01:35:58Z",
@@ -1750,7 +1736,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28446": {
-  "updated_at": "2026-12-01T17:43:41Z",
+  "updated_at": "2026-12-06T16:22:50Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 8 | Financial Projections II (Flash Memory 2)",
@@ -1760,7 +1746,7 @@
     "type": "prep",
     "due": "2026-12-01T12:45:00+09:00",
     "url": null,
-    "summary": "Read the case and prepare forecasted financial statements answering the assigned questions.",
+    "summary": "Read the Flash Memory, Inc. case to prepare for the session.",
     "note": ""
    },
    {
@@ -1768,7 +1754,15 @@
     "type": "prep",
     "due": "2026-12-01T12:45:00+09:00",
     "url": null,
-    "summary": "Read Chapter 30 of BMAE.",
+    "summary": "Read BMAE Chapter 30 on financial projections.",
+    "note": ""
+   },
+   {
+    "title": "Flash Memory, Inc. Case Assignment",
+    "type": "assignment",
+    "due": "2026-12-01T12:45:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/files/139995",
+    "summary": "Prepare forecasted financial statements and answer the case questions using the Excel template.",
     "note": ""
    }
   ]
@@ -1961,32 +1955,32 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986": {
-  "updated_at": "2026-12-01T01:27:56Z",
+  "updated_at": "2026-12-06T23:50:45Z",
   "kind": "canvas_item",
   "course": "DAB",
   "title": "Edgcomb Metal (A) Online Poll",
   "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542": {
-  "updated_at": "2026-12-05T07:25:51Z",
+  "updated_at": "2026-12-07T03:29:54Z",
   "kind": "page",
   "course": "DAB",
   "title": "SESSION 10 | Regression Analysis | Edgcomb Metals (A)",
   "items": [
    {
-    "title": "Prep: Case – Edgcomb Metals (A) (UV3319)",
+    "title": "Prep: Case – Edgcomb Metals (A)",
     "type": "prep",
     "due": "2026-12-07T09:45:00+09:00",
     "url": null,
-    "summary": "Read the Edgcomb Metals (A) case and prepare the discussion questions.",
+    "summary": "Read the Edgcomb Metals (A) case to prepare for the session.",
     "note": ""
    },
    {
-    "title": "Prep: Edgcomb Metals Data (EdgcombMetals.xlsx)",
+    "title": "Prep: Edgcomb Metals Data",
     "type": "prep",
     "due": "2026-12-07T09:45:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134114",
-    "summary": "Download the data file needed to answer the discussion questions.",
+    "summary": "Review the Edgcomb Metals data file for the regression analysis exercise.",
     "note": ""
    },
    {
@@ -1994,7 +1988,7 @@
     "type": "assignment",
     "due": "2026-12-07T07:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986",
-    "summary": "Submit the online poll on the Edgcomb Metals case.",
+    "summary": "Complete the online poll on the Edgcomb Metals regression analysis before class.",
     "note": ""
    }
   ]
@@ -2038,17 +2032,17 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28362": {
-  "updated_at": "2026-12-02T18:44:38Z",
+  "updated_at": "2026-12-07T05:45:59Z",
   "kind": "page",
   "course": "TOM",
   "title": "SESSION 10 | Supply Chain Management | Zara: IT for Fast Fashion | December 7 (12:45-14:45)",
   "items": [
    {
-    "title": "Prep: HBS Case 604-081 Zara: IT for Fast Fashion",
+    "title": "Prep: Case – Zara: IT for Fast Fashion",
     "type": "prep",
     "due": "2026-12-07T12:45:00+09:00",
     "url": null,
-    "summary": "Read the Zara: IT for Fast Fashion case before class.",
+    "summary": "Read the Zara: IT for Fast Fashion case to prepare for the session.",
     "note": ""
    },
    {
@@ -2056,8 +2050,16 @@
     "type": "prep",
     "due": "2026-12-07T12:45:00+09:00",
     "url": null,
-    "summary": "Optionally read the Operations and Process Management textbook.",
+    "summary": "Optionally read the recommended textbook chapter on operations and process management.",
     "note": "optional"
+   },
+   {
+    "title": "Prep: Discussion Questions on Zara's Operations and IT",
+    "type": "prep",
+    "due": "2026-12-07T12:45:00+09:00",
+    "url": null,
+    "summary": "Prepare answers to the discussion questions about Zara's POS system and operations.",
+    "note": ""
    }
   ]
  },
@@ -2085,7 +2087,7 @@
   "items": []
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448": {
-  "updated_at": "2026-12-04T07:10:35Z",
+  "updated_at": "2026-12-06T14:08:30Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 10 | Payout Policy",
@@ -2095,7 +2097,15 @@
     "type": "prep",
     "due": "2026-12-10T12:45:00+09:00",
     "url": null,
-    "summary": "Read the chapter and prepare answers to the discussion questions on payout policy.",
+    "summary": "Read BMAE Chapter 15 on payout policy.",
+    "note": ""
+   },
+   {
+    "title": "Prep: Discussion Questions on Payout Policy",
+    "type": "prep",
+    "due": "2026-12-10T12:45:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/files/140288",
+    "summary": "Answer the discussion questions on Apple and Amazon payout decisions before class.",
     "note": ""
    }
   ]
@@ -2112,6 +2122,99 @@
     "due": "2026-12-08T09:45:00+09:00",
     "url": "https://hbsp.harvard.edu/import/1479227",
     "summary": "Purchase and read the HBS case on Sony before class.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000": {
+  "updated_at": "2026-12-07T05:06:54Z",
+  "kind": "canvas_item",
+  "course": "DAB",
+  "title": "Global Warming Online Poll",
+  "summary": ""
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9917": {
+  "updated_at": "2026-12-07T06:49:07Z",
+  "kind": "canvas_item",
+  "course": "LD",
+  "title": "Session 11  Weekly Reflection",
+  "summary": "Write a weekly reflection on this week's theme, Integrity, using the usual template."
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28469": {
+  "updated_at": "2026-12-07T07:00:36Z",
+  "kind": "page",
+  "course": "LD",
+  "title": "SESSION 11 | Integrity Management",
+  "items": []
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/27869": {
+  "updated_at": "2026-12-07T07:01:02Z",
+  "kind": "page",
+  "course": "LD",
+  "title": "INDIVIDUAL SESSION  | January-April 2027",
+  "items": [
+   {
+    "title": "Sign up for LD individual coaching session timeslot",
+    "type": "task",
+    "due": "2026-12-31T00:00:00+09:00",
+    "url": "https://docs.google.com/spreadsheets/d/141_KhkuBGIvwwBxWVBc2XHt3CjBXExEHv933FZhi2ps/edit?usp=sharing",
+    "summary": "Sign up for a 30-minute individual coaching session before the schedule is locked.",
+    "note": "time TBD"
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/27870": {
+  "updated_at": "2026-12-07T07:02:10Z",
+  "kind": "page",
+  "course": "LD",
+  "title": "Leadership Reflection Conference & Leadership Development Portfolio",
+  "items": [
+   {
+    "title": "Leadership Development Portfolio – Finalize Sections 1-8",
+    "type": "assignment",
+    "due": "2027-05-07T00:00:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/files/140341",
+    "summary": "Review, update, and finalize Sections 1-8 of your Leadership Development Portfolio.",
+    "note": "time TBD"
+   },
+   {
+    "title": "Leadership Development Portfolio – Submission",
+    "type": "assignment",
+    "due": "2027-05-09T23:59:00+09:00",
+    "url": null,
+    "summary": "Submit your completed Leadership Development Portfolio via Session 12 Assignments on Canvas.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544": {
+  "updated_at": "2026-12-07T05:08:17Z",
+  "kind": "page",
+  "course": "DAB",
+  "title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
+  "items": [
+   {
+    "title": "Prep: Case – Global Warming Revisited (A)",
+    "type": "prep",
+    "due": "2026-12-10T09:45:00+09:00",
+    "url": null,
+    "summary": "Read the Global Warming Revisited (A) case to prepare for the session.",
+    "note": ""
+   },
+   {
+    "title": "Prep: Global Temperature Data",
+    "type": "prep",
+    "due": "2026-12-10T09:45:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134119",
+    "summary": "Review the global temperature dataset for the time series analysis exercise.",
+    "note": ""
+   },
+   {
+    "title": "Global Warming Online Poll",
+    "type": "assignment",
+    "due": "2026-12-10T07:00:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000",
+    "summary": "Complete the online poll on the global warming time series analysis before class.",
     "note": ""
    }
   ]
