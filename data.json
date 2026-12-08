@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-07T10:11:38+00:00",
+ "generated_at": "2026-12-08T10:10:12+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9948",
-   "course": "DAB",
-   "title": "Pilgrim Bank (A) Online Poll",
-   "type": "assignment",
-   "due": "2026-11-22T22:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9948",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-18T10:11:50+00:00"
-  },
-  {
-   "id": "canvas:assignment:9945",
-   "course": "ST",
-   "title": "Group Assignment 2: Industry evolution and dynamics",
-   "type": "assignment",
-   "due": "2026-11-23T08:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9945",
-   "source": "canvas",
-   "summary": "Submit a one-page summary on complementors, ecosystem actors, and future industry forces.",
-   "first_seen": "2026-11-17T10:11:48+00:00"
-  },
   {
    "id": "canvas:assignment:9914",
    "course": "LD",
@@ -165,6 +143,28 @@
    "source": "canvas",
    "summary": "",
    "first_seen": "2026-12-01T10:11:08+00:00"
+  },
+  {
+   "id": "canvas:assignment:9923",
+   "course": "ST",
+   "title": "Group Presentations",
+   "type": "assignment",
+   "due": "2026-12-08T09:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9923",
+   "source": "canvas",
+   "summary": "Upload your group's presentation slides labeled with team number and company name.",
+   "first_seen": "2026-12-08T10:10:12+00:00"
+  },
+  {
+   "id": "canvas:assignment:9924",
+   "course": "ST",
+   "title": "Group Project Reports",
+   "type": "assignment",
+   "due": "2026-12-08T09:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9924",
+   "source": "canvas",
+   "summary": "Upload your group's project report, maximum 20 pages with required formatting.",
+   "first_seen": "2026-12-08T10:10:12+00:00"
   },
   {
    "id": "canvas:assignment:9916",
@@ -772,6 +772,20 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-11-06T16:33:38+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules#finalexam",
+   "course": "DAB",
+   "title": "Final Exam",
+   "type": "exam",
+   "due": "2026-12-14T09:00:00+09:00",
+   "url": null,
+   "summary": "Take the final exam in class at the scheduled time.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules",
+   "source_title": "Module outline",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-08T10:10:12+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28300#prepfreemarkabbeywineryabridgedcase",
@@ -1656,6 +1670,20 @@
    "first_seen": "2026-11-23T10:10:54+00:00"
   },
   {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28452#pilgrimbankaonlinepoll",
+   "course": "DAB",
+   "title": "Pilgrim Bank (A) Online Poll",
+   "type": "assignment",
+   "due": "2026-11-23T07:00:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9948",
+   "summary": "Submit your discussion-question answers via the online poll before class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28452",
+   "source_title": "SESSION 6 | Sampling | Pilgrim Bank (A)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-08T10:10:12+00:00"
+  },
+  {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28443#prepcaseflashmemoryinc",
    "course": "CF",
    "title": "Prep: Case – Flash Memory, Inc.",
@@ -2326,6 +2354,42 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-07T10:11:38+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571#finalexamination",
+   "course": "DAB",
+   "title": "Final Examination",
+   "type": "exam",
+   "due": "2026-12-14T13:00:00+09:00",
+   "url": null,
+   "summary": "Take the final exam in class and submit your answers by the deadline.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571",
+   "source_title": "FINAL EXAMINATION",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-08T10:10:12+00:00"
+  },
+  {
+   "id": "canvas:assignment:9948",
+   "course": "DAB",
+   "title": "Pilgrim Bank (A) Online Poll",
+   "type": "assignment",
+   "due": "2026-11-22T22:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9948",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-18T10:11:50+00:00"
+  },
+  {
+   "id": "canvas:assignment:9945",
+   "course": "ST",
+   "title": "Group Assignment 2: Industry evolution and dynamics",
+   "type": "assignment",
+   "due": "2026-11-23T08:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9945",
+   "source": "canvas",
+   "summary": "Submit a one-page summary on complementors, ecosystem actors, and future industry forces.",
+   "first_seen": "2026-11-17T10:11:48+00:00"
   },
   {
    "id": "canvas:quiz:6307",

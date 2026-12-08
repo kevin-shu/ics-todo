@@ -677,11 +677,20 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules": {
-  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |\n| 9 | 2026-12-03 | THU | 09:45-11:45 |\n| 10 | 2026-12-07 | MON | 09:45-11:45 |\n| 11 | 2026-12-10 | THU | 09:45-11:45 |",
+  "updated_at": "MODULE 0 | INTRODUCTION TO DAB\n| 1 | 2026-11-05 | THU | 09:45-11:45 |\nMODULE 1 | RISK MANAGEMENT\n| 2 | 2026-11-09 | MON | 09:45-11:45 |\n| 3 | 2026-11-12 | THU | 09:45-11:45 |\n| 4 | 2026-11-16 | MON | 09:45-11:45 |\nMODULE 2 | DATA ANALYTICS\n| 5 | 2026-11-19 | THU | 09:45-11:45 |\n| 6 | 2026-11-23 | MON | 09:45-11:45 |\n| 7 | 2026-11-26 | THU | 09:45-11:45 |\n| 8 | 2026-11-30 | MON | 09:45-11:45 |\n| 9 | 2026-12-03 | THU | 09:45-11:45 |\n| 10 | 2026-12-07 | MON | 09:45-11:45 |\n| 11 | 2026-12-10 | THU | 09:45-11:45 |\n| FINAL | 2026-12-14 | MON | 09:00-13:00 |",
   "kind": "page",
   "course": "DAB",
   "title": "Module outline",
-  "items": []
+  "items": [
+   {
+    "title": "Final Exam",
+    "type": "exam",
+    "due": "2026-12-14T09:00:00+09:00",
+    "url": null,
+    "summary": "Take the final exam in class at the scheduled time.",
+    "note": ""
+   }
+  ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28300": {
   "updated_at": "2026-11-05T03:00:34Z",
@@ -1281,13 +1290,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9945": {
-  "updated_at": "2026-11-19T23:44:40Z",
-  "kind": "canvas_item",
-  "course": "ST",
-  "title": "Group Assignment 2: Industry evolution and dynamics",
-  "summary": "Submit a one-page summary on complementors, ecosystem actors, and future industry forces."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28416": {
   "updated_at": "2026-11-18T14:33:15Z",
   "kind": "page",
@@ -1414,13 +1416,6 @@
     "note": ""
    }
   ]
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9948": {
-  "updated_at": "2026-11-23T00:02:15Z",
-  "kind": "canvas_item",
-  "course": "DAB",
-  "title": "Pilgrim Bank (A) Online Poll",
-  "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28452": {
   "updated_at": "2026-11-23T02:52:29Z",
@@ -2080,7 +2075,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1267/modules/items/28551": {
-  "updated_at": "2026-12-04T08:25:57Z",
+  "updated_at": "2026-12-08T04:28:30Z",
   "kind": "page",
   "course": "MBAE",
   "title": "VIDEO | Karuizawa Team Building Program 2026 - Where Our MBA Journey Began",
@@ -2215,6 +2210,36 @@
     "due": "2026-12-10T07:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000",
     "summary": "Complete the online poll on the global warming time series analysis before class.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9923": {
+  "updated_at": "2026-12-07T12:03:12Z",
+  "kind": "canvas_item",
+  "course": "ST",
+  "title": "Group Presentations",
+  "summary": "Upload your group's presentation slides labeled with team number and company name."
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9924": {
+  "updated_at": "2026-12-07T12:03:10Z",
+  "kind": "canvas_item",
+  "course": "ST",
+  "title": "Group Project Reports",
+  "summary": "Upload your group's project report, maximum 20 pages with required formatting."
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571": {
+  "updated_at": "2026-12-08T06:35:45Z",
+  "kind": "page",
+  "course": "DAB",
+  "title": "FINAL EXAMINATION",
+  "items": [
+   {
+    "title": "Final Examination",
+    "type": "exam",
+    "due": "2026-12-14T13:00:00+09:00",
+    "url": null,
+    "summary": "Take the final exam in class and submit your answers by the deadline.",
     "note": ""
    }
   ]
