@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-08T10:10:12+00:00",
+ "generated_at": "2026-12-09T10:10:16+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9914",
-   "course": "LD",
-   "title": "Session 8  Weekly Reflection",
-   "type": "assignment",
-   "due": "2026-11-24T14:59:59Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9914",
-   "source": "canvas",
-   "summary": "Submit a weekly reflection assignment due Tuesday.",
-   "first_seen": "2026-11-21T10:10:11+00:00"
-  },
   {
    "id": "canvas:quiz:6308",
    "course": "IW",
@@ -152,7 +141,7 @@
    "due": "2026-12-08T09:00:00Z",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9923",
    "source": "canvas",
-   "summary": "Upload your group's presentation slides labeled with team number and company name.",
+   "summary": "Upload group presentation slides (max 7 minutes) for the group's company.",
    "first_seen": "2026-12-08T10:10:12+00:00"
   },
   {
@@ -163,7 +152,7 @@
    "due": "2026-12-08T09:00:00Z",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9924",
    "source": "canvas",
-   "summary": "Upload your group's project report, maximum 20 pages with required formatting.",
+   "summary": "Upload the group project report (max 20 pages) for the group.",
    "first_seen": "2026-12-08T10:10:12+00:00"
   },
   {
@@ -962,7 +951,7 @@
    "type": "exam",
    "due": "2026-12-16T09:00:00+09:00",
    "url": null,
-   "summary": "Take the final exam.",
+   "summary": "Final examination for the strategy course.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1381/modules",
    "source_title": "Module outline",
    "note": "",
@@ -2246,11 +2235,11 @@
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448#prepbmaechapter15",
    "course": "CF",
-   "title": "Prep: BMAE Chapter 15",
+   "title": "Prep: BMAE, Chapter 15",
    "type": "prep",
    "due": "2026-12-10T12:45:00+09:00",
    "url": null,
-   "summary": "Read BMAE Chapter 15 on payout policy.",
+   "summary": "Read BMAE Ch.15 and prepare answers to the payout policy discussion questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448",
    "source_title": "SESSION 10 | Payout Policy",
    "note": "",
@@ -2258,18 +2247,18 @@
    "first_seen": "2026-12-04T10:10:26+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448#prepdiscussionquestionsonpayoutpolicy",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448#prepappleandamazonfinancialdata",
    "course": "CF",
-   "title": "Prep: Discussion Questions on Payout Policy",
+   "title": "Prep: Apple and Amazon financial data",
    "type": "prep",
    "due": "2026-12-10T12:45:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/files/140288",
-   "summary": "Answer the discussion questions on Apple and Amazon payout decisions before class.",
+   "summary": "Review Apple and Amazon financial figures to answer the payout discussion questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448",
    "source_title": "SESSION 10 | Payout Policy",
    "note": "",
    "source": "page",
-   "first_seen": "2026-12-07T10:11:38+00:00"
+   "first_seen": "2026-12-09T10:10:16+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28338#prephbscaseonsony",
@@ -2334,7 +2323,7 @@
    "type": "prep",
    "due": "2026-12-10T09:45:00+09:00",
    "url": null,
-   "summary": "Read the Global Warming Revisited (A) case to prepare for the session.",
+   "summary": "Read the Global Warming Revisited (A) case for class discussion.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544",
    "source_title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
    "note": "",
@@ -2348,7 +2337,7 @@
    "type": "prep",
    "due": "2026-12-10T09:45:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134119",
-   "summary": "Review the global temperature dataset for the time series analysis exercise.",
+   "summary": "Review the global temperature dataset to answer the discussion questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544",
    "source_title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
    "note": "",
@@ -2362,12 +2351,37 @@
    "type": "exam",
    "due": "2026-12-14T13:00:00+09:00",
    "url": null,
-   "summary": "Take the final exam in class and submit your answers by the deadline.",
+   "summary": "Complete and submit the final exam case analysis by the deadline.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571",
    "source_title": "FINAL EXAMINATION",
    "note": "",
    "source": "page",
    "first_seen": "2026-12-08T10:10:12+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449#prepbmaechapter1718",
+   "course": "CF",
+   "title": "Prep: BMAE, Chapter 17 & 18",
+   "type": "prep",
+   "due": "2026-12-11T12:45:00+09:00",
+   "url": null,
+   "summary": "Read textbook Ch.17 and Ch.18 (18-1, 18-3, 18-5) on capital structure.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449",
+   "source_title": "SESSION 11 | Optimal Capital Structure",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-09T10:10:16+00:00"
+  },
+  {
+   "id": "canvas:assignment:9914",
+   "course": "LD",
+   "title": "Session 8  Weekly Reflection",
+   "type": "assignment",
+   "due": "2026-11-24T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9914",
+   "source": "canvas",
+   "summary": "Submit a weekly reflection assignment due Tuesday.",
+   "first_seen": "2026-11-21T10:10:11+00:00"
   },
   {
    "id": "canvas:assignment:9948",

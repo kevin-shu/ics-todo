@@ -813,7 +813,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1381/modules": {
-  "updated_at": "Module 1: Industry-level perspectives\nModule 2: Business-level perspectives\nModule 3: Organizational-level perspectives\nGroup presentations\nFINAL EXAM | 2026-12-16 | WED | 09:00-13:00",
+  "updated_at": "Module 1: Industry-level perspectives\nModule 2: Business-level perspectives\nModule 3: Organizational-level perspectives\nModule 4: Presentations and examination\nGroup presentations\nFINAL EXAM | 2026-12-16 | WED | 09:00-13:00",
   "kind": "page",
   "course": "ST",
   "title": "Module outline",
@@ -823,7 +823,7 @@
     "type": "exam",
     "due": "2026-12-16T09:00:00+09:00",
     "url": null,
-    "summary": "Take the final exam.",
+    "summary": "Final examination for the strategy course.",
     "note": ""
    }
   ]
@@ -1568,13 +1568,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9914": {
-  "updated_at": "2026-11-20T13:29:15Z",
-  "kind": "canvas_item",
-  "course": "LD",
-  "title": "Session 8  Weekly Reflection",
-  "summary": "Submit a weekly reflection assignment due Tuesday."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9951": {
   "updated_at": "2026-12-03T06:12:42Z",
   "kind": "canvas_item",
@@ -1763,7 +1756,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9960": {
-  "updated_at": "2026-11-29T14:46:36Z",
+  "updated_at": "2026-12-08T15:30:30Z",
   "kind": "canvas_item",
   "course": "IW",
   "title": "[F 26-27] IW 10 Post-session assignment",
@@ -2082,25 +2075,25 @@
   "items": []
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448": {
-  "updated_at": "2026-12-06T14:08:30Z",
+  "updated_at": "2026-12-09T07:54:13Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 10 | Payout Policy",
   "items": [
    {
-    "title": "Prep: BMAE Chapter 15",
+    "title": "Prep: BMAE, Chapter 15",
     "type": "prep",
     "due": "2026-12-10T12:45:00+09:00",
     "url": null,
-    "summary": "Read BMAE Chapter 15 on payout policy.",
+    "summary": "Read BMAE Ch.15 and prepare answers to the payout policy discussion questions.",
     "note": ""
    },
    {
-    "title": "Prep: Discussion Questions on Payout Policy",
+    "title": "Prep: Apple and Amazon financial data",
     "type": "prep",
     "due": "2026-12-10T12:45:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/files/140288",
-    "summary": "Answer the discussion questions on Apple and Amazon payout decisions before class.",
+    "summary": "Review Apple and Amazon financial figures to answer the payout discussion questions.",
     "note": ""
    }
   ]
@@ -2183,7 +2176,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544": {
-  "updated_at": "2026-12-07T05:08:17Z",
+  "updated_at": "2026-12-09T10:03:04Z",
   "kind": "page",
   "course": "DAB",
   "title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
@@ -2193,7 +2186,7 @@
     "type": "prep",
     "due": "2026-12-10T09:45:00+09:00",
     "url": null,
-    "summary": "Read the Global Warming Revisited (A) case to prepare for the session.",
+    "summary": "Read the Global Warming Revisited (A) case for class discussion.",
     "note": ""
    },
    {
@@ -2201,7 +2194,7 @@
     "type": "prep",
     "due": "2026-12-10T09:45:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134119",
-    "summary": "Review the global temperature dataset for the time series analysis exercise.",
+    "summary": "Review the global temperature dataset to answer the discussion questions.",
     "note": ""
    },
    {
@@ -2209,27 +2202,27 @@
     "type": "assignment",
     "due": "2026-12-10T07:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000",
-    "summary": "Complete the online poll on the global warming time series analysis before class.",
+    "summary": "Complete the online poll on global warming before class.",
     "note": ""
    }
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9923": {
-  "updated_at": "2026-12-07T12:03:12Z",
+  "updated_at": "2026-12-08T22:08:39Z",
   "kind": "canvas_item",
   "course": "ST",
   "title": "Group Presentations",
-  "summary": "Upload your group's presentation slides labeled with team number and company name."
+  "summary": "Upload group presentation slides (max 7 minutes) for the group's company."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9924": {
-  "updated_at": "2026-12-07T12:03:10Z",
+  "updated_at": "2026-12-08T21:58:39Z",
   "kind": "canvas_item",
   "course": "ST",
   "title": "Group Project Reports",
-  "summary": "Upload your group's project report, maximum 20 pages with required formatting."
+  "summary": "Upload the group project report (max 20 pages) for the group."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571": {
-  "updated_at": "2026-12-08T06:35:45Z",
+  "updated_at": "2026-12-09T07:42:41Z",
   "kind": "page",
   "course": "DAB",
   "title": "FINAL EXAMINATION",
@@ -2239,7 +2232,31 @@
     "type": "exam",
     "due": "2026-12-14T13:00:00+09:00",
     "url": null,
-    "summary": "Take the final exam in class and submit your answers by the deadline.",
+    "summary": "Complete and submit the final exam case analysis by the deadline.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449": {
+  "updated_at": "2026-12-08T18:45:41Z",
+  "kind": "page",
+  "course": "CF",
+  "title": "SESSION 11 | Optimal Capital Structure",
+  "items": [
+   {
+    "title": "Prep: Case – Flash Memory, Inc.",
+    "type": "prep",
+    "due": "2026-12-11T12:45:00+09:00",
+    "url": null,
+    "summary": "Read the Flash Memory case and prepare answers to the WACC calculation questions.",
+    "note": ""
+   },
+   {
+    "title": "Prep: BMAE, Chapter 17 & 18",
+    "type": "prep",
+    "due": "2026-12-11T12:45:00+09:00",
+    "url": null,
+    "summary": "Read textbook Ch.17 and Ch.18 (18-1, 18-3, 18-5) on capital structure.",
     "note": ""
    }
   ]
