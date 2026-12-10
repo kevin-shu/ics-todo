@@ -1521,13 +1521,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6308": {
-  "updated_at": "d41d8cd98f00b204e9800998ecf8427e",
-  "kind": "canvas_item",
-  "course": "IW",
-  "title": "[F 26-27] IW Session 10 Pre-session quiz",
-  "summary": ""
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27603": {
   "updated_at": "2026-11-25T06:10:21Z",
   "kind": "page",
@@ -1605,13 +1598,6 @@
     "note": "time TBD"
    }
   ]
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1380/quizzes/6309": {
-  "updated_at": "af90a26aa42a50500069599de3238969",
-  "kind": "canvas_item",
-  "course": "TOM",
-  "title": "[AY26-27] Peer Evaluation Submission",
-  "summary": "Submit your peer evaluation sheet."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9955": {
   "updated_at": "2026-11-25T23:58:05Z",
@@ -2052,17 +2038,17 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28418": {
-  "updated_at": "2026-12-04T00:18:31Z",
+  "updated_at": "2026-12-10T06:14:29Z",
   "kind": "page",
   "course": "TOM",
   "title": "SESSION 11 | Simulation |  Root Beer Game | December 9 (12:45-14:45) ",
   "items": [
    {
-    "title": "Task: Complete Root Beer Game simulation",
+    "title": "Complete the Root Beer Game simulation",
     "type": "task",
     "due": "2026-12-09T21:00:00+09:00",
     "url": null,
-    "summary": "Complete the Root Beer Game supply chain simulation online before the deadline.",
+    "summary": "Register and run through the Root Beer Game simulation before the deadline.",
     "note": ""
    }
   ]
@@ -2099,7 +2085,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28338": {
-  "updated_at": "2026-12-04T03:12:36Z",
+  "updated_at": "2026-12-09T11:43:24Z",
   "kind": "page",
   "course": "ST",
   "title": "9 | 2026-12-08 | TUE | 0945-1145 | Strategy Implementation",
@@ -2109,13 +2095,13 @@
     "type": "prep",
     "due": "2026-12-08T09:45:00+09:00",
     "url": "https://hbsp.harvard.edu/import/1479227",
-    "summary": "Purchase and read the HBS case on Sony before class.",
+    "summary": "Read the HBS case on Sony and prepare to discuss the questions.",
     "note": ""
    }
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000": {
-  "updated_at": "2026-12-07T05:06:54Z",
+  "updated_at": "2026-12-09T23:37:07Z",
   "kind": "canvas_item",
   "course": "DAB",
   "title": "Global Warming Online Poll",
@@ -2176,7 +2162,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544": {
-  "updated_at": "2026-12-09T10:03:04Z",
+  "updated_at": "2026-12-10T03:53:12Z",
   "kind": "page",
   "course": "DAB",
   "title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
@@ -2186,7 +2172,7 @@
     "type": "prep",
     "due": "2026-12-10T09:45:00+09:00",
     "url": null,
-    "summary": "Read the Global Warming Revisited (A) case for class discussion.",
+    "summary": "Read the case and prepare discussion questions on global warming data.",
     "note": ""
    },
    {
@@ -2194,7 +2180,7 @@
     "type": "prep",
     "due": "2026-12-10T09:45:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134119",
-    "summary": "Review the global temperature dataset to answer the discussion questions.",
+    "summary": "Review the global temperature datasets for the case discussion.",
     "note": ""
    },
    {

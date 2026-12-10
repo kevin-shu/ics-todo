@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-09T10:10:16+00:00",
+ "generated_at": "2026-12-10T10:10:26+00:00",
  "items": [
-  {
-   "id": "canvas:quiz:6308",
-   "course": "IW",
-   "title": "[F 26-27] IW Session 10 Pre-session quiz",
-   "type": "quiz",
-   "due": "2026-11-24T23:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6308",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-20T10:12:44+00:00"
-  },
-  {
-   "id": "canvas:quiz:6309",
-   "course": "TOM",
-   "title": "[AY26-27] Peer Evaluation Submission",
-   "type": "quiz",
-   "due": "2026-11-25T11:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1380/quizzes/6309",
-   "source": "canvas",
-   "summary": "Submit your peer evaluation sheet.",
-   "first_seen": "2026-11-23T10:10:54+00:00"
-  },
   {
    "id": "canvas:assignment:9955",
    "course": "DAB",
@@ -2219,18 +2197,18 @@
    "first_seen": "2026-12-07T10:11:38+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28418#taskcompleterootbeergamesimulation",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28418#completetherootbeergamesimulation",
    "course": "TOM",
-   "title": "Task: Complete Root Beer Game simulation",
+   "title": "Complete the Root Beer Game simulation",
    "type": "task",
    "due": "2026-12-09T21:00:00+09:00",
    "url": null,
-   "summary": "Complete the Root Beer Game supply chain simulation online before the deadline.",
+   "summary": "Register and run through the Root Beer Game simulation before the deadline.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1380/modules/items/28418",
    "source_title": "SESSION 11 | Simulation |  Root Beer Game | December 9 (12:45-14:45) ",
    "note": "",
    "source": "page",
-   "first_seen": "2026-12-04T10:10:26+00:00"
+   "first_seen": "2026-12-10T10:10:26+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28448#prepbmaechapter15",
@@ -2267,7 +2245,7 @@
    "type": "prep",
    "due": "2026-12-08T09:45:00+09:00",
    "url": "https://hbsp.harvard.edu/import/1479227",
-   "summary": "Purchase and read the HBS case on Sony before class.",
+   "summary": "Read the HBS case on Sony and prepare to discuss the questions.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28338",
    "source_title": "9 | 2026-12-08 | TUE | 0945-1145 | Strategy Implementation",
    "note": "",
@@ -2323,7 +2301,7 @@
    "type": "prep",
    "due": "2026-12-10T09:45:00+09:00",
    "url": null,
-   "summary": "Read the Global Warming Revisited (A) case for class discussion.",
+   "summary": "Read the case and prepare discussion questions on global warming data.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544",
    "source_title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
    "note": "",
@@ -2337,7 +2315,7 @@
    "type": "prep",
    "due": "2026-12-10T09:45:00+09:00",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/files/134119",
-   "summary": "Review the global temperature dataset to answer the discussion questions.",
+   "summary": "Review the global temperature datasets for the case discussion.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544",
    "source_title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
    "note": "",
@@ -2371,6 +2349,28 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-09T10:10:16+00:00"
+  },
+  {
+   "id": "canvas:quiz:6308",
+   "course": "IW",
+   "title": "[F 26-27] IW Session 10 Pre-session quiz",
+   "type": "quiz",
+   "due": "2026-11-24T23:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6308",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-20T10:12:44+00:00"
+  },
+  {
+   "id": "canvas:quiz:6309",
+   "course": "TOM",
+   "title": "[AY26-27] Peer Evaluation Submission",
+   "type": "quiz",
+   "due": "2026-11-25T11:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1380/quizzes/6309",
+   "source": "canvas",
+   "summary": "Submit your peer evaluation sheet.",
+   "first_seen": "2026-11-23T10:10:54+00:00"
   },
   {
    "id": "canvas:assignment:9914",
