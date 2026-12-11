@@ -1546,7 +1546,7 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28444": {
-  "updated_at": "2026-11-24T09:09:25Z",
+  "updated_at": "2026-12-10T10:48:14Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 6 | Cost of Capital | CASE STUDY:  Nike, Inc.   ",
@@ -1598,13 +1598,6 @@
     "note": "time TBD"
    }
   ]
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9955": {
-  "updated_at": "2026-11-25T23:58:05Z",
-  "kind": "canvas_item",
-  "course": "DAB",
-  "title": "Waite First Securities Online Poll",
-  "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27599": {
   "updated_at": "2026-10-27T23:54:56Z",
@@ -2115,11 +2108,28 @@
   "summary": "Write a weekly reflection on this week's theme, Integrity, using the usual template."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28469": {
-  "updated_at": "2026-12-07T07:00:36Z",
+  "updated_at": "2026-12-11T08:22:05Z",
   "kind": "page",
   "course": "LD",
   "title": "SESSION 11 | Integrity Management",
-  "items": []
+  "items": [
+   {
+    "title": "Prep: Session 11 1211 pre.pdf",
+    "type": "prep",
+    "due": "2026-12-11T00:00:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/files/140342",
+    "summary": "Review the pre-session slides on integrity management, including coaching info.",
+    "note": "time TBD"
+   },
+   {
+    "title": "Prep: Session 11 Part 2 GD",
+    "type": "prep",
+    "due": "2026-12-11T00:00:00+09:00",
+    "url": "https://docs.google.com/presentation/d/1l8unaBcWp2WA9bub0HtlJDNfo8X0i-N-qAhwx7qdk14/edit?slide=id.p#slide=id.p",
+    "summary": "Review part 2 of the pre-session slides on integrity management.",
+    "note": "time TBD"
+   }
+  ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/27869": {
   "updated_at": "2026-12-07T07:01:02Z",
@@ -2138,25 +2148,25 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/27870": {
-  "updated_at": "2026-12-07T07:02:10Z",
+  "updated_at": "2026-12-11T08:39:18Z",
   "kind": "page",
   "course": "LD",
   "title": "Leadership Reflection Conference & Leadership Development Portfolio",
   "items": [
    {
-    "title": "Leadership Development Portfolio – Finalize Sections 1-8",
+    "title": "Finalize Leadership Development Portfolio Sections 1-8",
     "type": "assignment",
     "due": "2027-05-07T00:00:00+09:00",
-    "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/files/140341",
-    "summary": "Review, update, and finalize Sections 1-8 of your Leadership Development Portfolio.",
+    "url": null,
+    "summary": "Review, update, and finalize Sections 1-8 of your Portfolio.",
     "note": "time TBD"
    },
    {
-    "title": "Leadership Development Portfolio – Submission",
+    "title": "Submit Leadership Development Portfolio",
     "type": "assignment",
     "due": "2027-05-09T23:59:00+09:00",
-    "url": null,
-    "summary": "Submit your completed Leadership Development Portfolio via Session 12 Assignments on Canvas.",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/files/140497",
+    "summary": "Complete Sections 9.1-9.2 and submit your finalized Portfolio via Canvas.",
     "note": ""
    }
   ]
@@ -2208,7 +2218,7 @@
   "summary": "Upload the group project report (max 20 pages) for the group."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571": {
-  "updated_at": "2026-12-09T07:42:41Z",
+  "updated_at": "2026-12-11T09:04:45Z",
   "kind": "page",
   "course": "DAB",
   "title": "FINAL EXAMINATION",
@@ -2217,14 +2227,14 @@
     "title": "Final Examination",
     "type": "exam",
     "due": "2026-12-14T13:00:00+09:00",
-    "url": null,
-    "summary": "Complete and submit the final exam case analysis by the deadline.",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10003",
+    "summary": "Complete and submit the final exam case analysis within the four-hour window.",
     "note": ""
    }
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449": {
-  "updated_at": "2026-12-08T18:45:41Z",
+  "updated_at": "2026-12-11T07:10:28Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 11 | Optimal Capital Structure",
@@ -2234,17 +2244,31 @@
     "type": "prep",
     "due": "2026-12-11T12:45:00+09:00",
     "url": null,
-    "summary": "Read the Flash Memory case and prepare answers to the WACC calculation questions.",
+    "summary": "Read the Flash Memory case and answer the assigned WACC calculation questions.",
     "note": ""
    },
    {
-    "title": "Prep: BMAE, Chapter 17 & 18",
+    "title": "Prep: BMAE Ch.17 & Ch.18 (18-1, 18-3, 18-5)",
     "type": "prep",
     "due": "2026-12-11T12:45:00+09:00",
     "url": null,
-    "summary": "Read textbook Ch.17 and Ch.18 (18-1, 18-3, 18-5) on capital structure.",
+    "summary": "Read textbook chapters 17 and 18, sections 18-1, 18-3, and 18-5.",
     "note": ""
    }
   ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10003": {
+  "updated_at": "2026-12-11T09:01:56Z",
+  "kind": "canvas_item",
+  "course": "DAB",
+  "title": "Final Examination",
+  "summary": ""
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9998": {
+  "updated_at": "2026-12-11T08:40:12Z",
+  "kind": "canvas_item",
+  "course": "LD",
+  "title": "Session 12  Final Asessment",
+  "summary": "Revise your Portfolio based on feedback and submit the final version."
  }
 }
