@@ -2108,28 +2108,11 @@
   "summary": "Write a weekly reflection on this week's theme, Integrity, using the usual template."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28469": {
-  "updated_at": "2026-12-11T08:22:05Z",
+  "updated_at": "2026-12-12T06:28:44Z",
   "kind": "page",
   "course": "LD",
   "title": "SESSION 11 | Integrity Management",
-  "items": [
-   {
-    "title": "Prep: Session 11 1211 pre.pdf",
-    "type": "prep",
-    "due": "2026-12-11T00:00:00+09:00",
-    "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/files/140342",
-    "summary": "Review the pre-session slides on integrity management, including coaching info.",
-    "note": "time TBD"
-   },
-   {
-    "title": "Prep: Session 11 Part 2 GD",
-    "type": "prep",
-    "due": "2026-12-11T00:00:00+09:00",
-    "url": "https://docs.google.com/presentation/d/1l8unaBcWp2WA9bub0HtlJDNfo8X0i-N-qAhwx7qdk14/edit?slide=id.p#slide=id.p",
-    "summary": "Review part 2 of the pre-session slides on integrity management.",
-    "note": "time TBD"
-   }
-  ]
+  "items": []
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/27869": {
   "updated_at": "2026-12-07T07:01:02Z",
@@ -2234,25 +2217,33 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449": {
-  "updated_at": "2026-12-11T07:10:28Z",
+  "updated_at": "2026-12-12T03:40:59Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 11 | Optimal Capital Structure",
   "items": [
    {
-    "title": "Prep: Case – Flash Memory, Inc.",
+    "title": "Prep: Case Flash Memory, Inc.",
     "type": "prep",
     "due": "2026-12-11T12:45:00+09:00",
     "url": null,
-    "summary": "Read the Flash Memory case and answer the assigned WACC calculation questions.",
+    "summary": "Read the Flash Memory, Inc. case before the session.",
     "note": ""
    },
    {
-    "title": "Prep: BMAE Ch.17 & Ch.18 (18-1, 18-3, 18-5)",
+    "title": "Prep: Textbook BMAE Ch.17 & Ch.18",
     "type": "prep",
     "due": "2026-12-11T12:45:00+09:00",
     "url": null,
-    "summary": "Read textbook chapters 17 and 18, sections 18-1, 18-3, and 18-5.",
+    "summary": "Read BMAE Chapter 17 and Chapter 18 (18-1, 18-3, 18-5) before the session.",
+    "note": ""
+   },
+   {
+    "title": "SESSION 11 | Assignment Questions",
+    "type": "assignment",
+    "due": "2026-12-11T12:45:00+09:00",
+    "url": null,
+    "summary": "Calculate Flash Memory's WACC after reading the case, following the given steps.",
     "note": ""
    }
   ]
