@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:10:01+00:00",
+ "generated_at": "2026-12-13T10:10:01+00:00",
  "items": [
   {
    "id": "canvas:assignment:9951",
@@ -2334,32 +2334,32 @@
    "first_seen": "2026-12-07T10:11:38+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449#preptextbookbmaech17ch18",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449#preptextbookbmaech17ch18181183185",
    "course": "CF",
-   "title": "Prep: Textbook BMAE Ch.17 & Ch.18",
+   "title": "Prep: Textbook BMAE Ch.17 & Ch.18 (18-1, 18-3, 18-5)",
    "type": "prep",
    "due": "2026-12-11T12:45:00+09:00",
    "url": null,
-   "summary": "Read BMAE Chapter 17 and Chapter 18 (18-1, 18-3, 18-5) before the session.",
+   "summary": "Read BMAE Chapter 17 and Chapter 18 sections 18-1, 18-3, and 18-5.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449",
    "source_title": "SESSION 11 | Optimal Capital Structure",
    "note": "",
    "source": "page",
-   "first_seen": "2026-12-12T10:10:01+00:00"
+   "first_seen": "2026-12-13T10:10:01+00:00"
   },
   {
-   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449#session11assignmentquestions",
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449#prepflashmemorywacccalculationquestions",
    "course": "CF",
-   "title": "SESSION 11 | Assignment Questions",
-   "type": "assignment",
+   "title": "Prep: Flash Memory WACC Calculation Questions",
+   "type": "prep",
    "due": "2026-12-11T12:45:00+09:00",
    "url": null,
-   "summary": "Calculate Flash Memory's WACC after reading the case, following the given steps.",
+   "summary": "Answer the case questions calculating Flash Memory's WACC before class.",
    "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449",
    "source_title": "SESSION 11 | Optimal Capital Structure",
    "note": "",
    "source": "page",
-   "first_seen": "2026-12-12T10:10:01+00:00"
+   "first_seen": "2026-12-13T10:10:01+00:00"
   },
   {
    "id": "canvas:assignment:9955",

@@ -2108,7 +2108,7 @@
   "summary": "Write a weekly reflection on this week's theme, Integrity, using the usual template."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28469": {
-  "updated_at": "2026-12-12T06:28:44Z",
+  "updated_at": "2026-12-13T04:17:03Z",
   "kind": "page",
   "course": "LD",
   "title": "SESSION 11 | Integrity Management",
@@ -2217,33 +2217,33 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449": {
-  "updated_at": "2026-12-12T03:40:59Z",
+  "updated_at": "2026-12-12T12:39:23Z",
   "kind": "page",
   "course": "CF",
   "title": "SESSION 11 | Optimal Capital Structure",
   "items": [
    {
-    "title": "Prep: Case Flash Memory, Inc.",
+    "title": "Prep: Case – Flash Memory, Inc.",
     "type": "prep",
     "due": "2026-12-11T12:45:00+09:00",
     "url": null,
-    "summary": "Read the Flash Memory, Inc. case before the session.",
+    "summary": "Read the case Flash Memory, Inc. before the session.",
     "note": ""
    },
    {
-    "title": "Prep: Textbook BMAE Ch.17 & Ch.18",
+    "title": "Prep: Textbook BMAE Ch.17 & Ch.18 (18-1, 18-3, 18-5)",
     "type": "prep",
     "due": "2026-12-11T12:45:00+09:00",
     "url": null,
-    "summary": "Read BMAE Chapter 17 and Chapter 18 (18-1, 18-3, 18-5) before the session.",
+    "summary": "Read BMAE Chapter 17 and Chapter 18 sections 18-1, 18-3, and 18-5.",
     "note": ""
    },
    {
-    "title": "SESSION 11 | Assignment Questions",
-    "type": "assignment",
+    "title": "Prep: Flash Memory WACC Calculation Questions",
+    "type": "prep",
     "due": "2026-12-11T12:45:00+09:00",
     "url": null,
-    "summary": "Calculate Flash Memory's WACC after reading the case, following the given steps.",
+    "summary": "Answer the case questions calculating Flash Memory's WACC before class.",
     "note": ""
    }
   ]
