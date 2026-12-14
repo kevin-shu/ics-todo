@@ -1561,13 +1561,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9951": {
-  "updated_at": "2026-12-03T06:12:42Z",
-  "kind": "canvas_item",
-  "course": "CF",
-  "title": "Written Assignment No.1 (Due: 23:59, November 29 (Sunday))",
-  "summary": "Submit Written Assignment No.1 as a PDF using the provided answer sheet."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9952": {
   "updated_at": "2026-12-06T12:55:59Z",
   "kind": "canvas_item",
@@ -1733,13 +1726,6 @@
     "note": ""
    }
   ]
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9960": {
-  "updated_at": "2026-12-08T15:30:30Z",
-  "kind": "canvas_item",
-  "course": "IW",
-  "title": "[F 26-27] IW 10 Post-session assignment",
-  "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9963": {
   "updated_at": "2026-11-29T23:48:11Z",
@@ -2201,7 +2187,7 @@
   "summary": "Upload the group project report (max 20 pages) for the group."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571": {
-  "updated_at": "2026-12-11T09:04:45Z",
+  "updated_at": "2026-12-14T07:48:06Z",
   "kind": "page",
   "course": "DAB",
   "title": "FINAL EXAMINATION",
@@ -2211,7 +2197,7 @@
     "type": "exam",
     "due": "2026-12-14T13:00:00+09:00",
     "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10003",
-    "summary": "Complete and submit the final exam case analysis within the four-hour window.",
+    "summary": "Take the in-class final exam based on an announced case and submit answers by 1:00 p.m.",
     "note": ""
    }
   ]
@@ -2249,11 +2235,11 @@
   ]
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10003": {
-  "updated_at": "2026-12-11T09:01:56Z",
+  "updated_at": "2026-12-14T04:00:35Z",
   "kind": "canvas_item",
   "course": "DAB",
   "title": "Final Examination",
-  "summary": ""
+  "summary": "Submit the final exam answers based on the Compass Maritime Services case."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9998": {
   "updated_at": "2026-12-11T08:40:12Z",

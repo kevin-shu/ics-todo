@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-13T10:10:01+00:00",
+ "generated_at": "2026-12-14T10:09:33+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9951",
-   "course": "CF",
-   "title": "Written Assignment No.1 (Due: 23:59, November 29 (Sunday))",
-   "type": "assignment",
-   "due": "2026-11-29T14:59:59Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9951",
-   "source": "canvas",
-   "summary": "Submit Written Assignment No.1 as a PDF using the provided answer sheet.",
-   "first_seen": "2026-11-21T10:10:11+00:00"
-  },
-  {
-   "id": "canvas:assignment:9960",
-   "course": "IW",
-   "title": "[F 26-27] IW 10 Post-session assignment",
-   "type": "assignment",
-   "due": "2026-11-29T14:59:59Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9960",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-25T10:10:17+00:00"
-  },
   {
    "id": "canvas:assignment:9963",
    "course": "DAB",
@@ -152,7 +130,7 @@
    "due": "2026-12-14T04:00:00Z",
    "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10003",
    "source": "canvas",
-   "summary": "",
+   "summary": "Submit the final exam answers based on the Compass Maritime Services case.",
    "first_seen": "2026-12-11T10:10:48+00:00"
   },
   {
@@ -1746,6 +1724,20 @@
    "first_seen": "2026-11-25T10:10:17+00:00"
   },
   {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27603#iw10postsessionassignment",
+   "course": "IW",
+   "title": "IW 10 Post-session assignment",
+   "type": "assignment",
+   "due": null,
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9960",
+   "summary": "Submit the post-session assignment for this session.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27603",
+   "source_title": "WEDNESDAY 25 NOVEMBER 2026 | SESSION 10 | AS IT HAPPENED: IMPACTFUL REPORTING",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-14T10:09:33+00:00"
+  },
+  {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28444#prepcasenikeinccostofcapitaldarden2001",
    "course": "CF",
    "title": "Prep: Case – Nike, Inc. Cost of Capital (Darden, 2001)",
@@ -2360,6 +2352,28 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-13T10:10:01+00:00"
+  },
+  {
+   "id": "canvas:assignment:9951",
+   "course": "CF",
+   "title": "Written Assignment No.1 (Due: 23:59, November 29 (Sunday))",
+   "type": "assignment",
+   "due": "2026-11-29T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9951",
+   "source": "canvas",
+   "summary": "Submit Written Assignment No.1 as a PDF using the provided answer sheet.",
+   "first_seen": "2026-11-21T10:10:11+00:00"
+  },
+  {
+   "id": "canvas:assignment:9960",
+   "course": "IW",
+   "title": "[F 26-27] IW 10 Post-session assignment",
+   "type": "assignment",
+   "due": "2026-11-29T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/9960",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-25T10:10:17+00:00"
   },
   {
    "id": "canvas:assignment:9955",
