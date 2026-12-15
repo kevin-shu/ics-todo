@@ -1664,13 +1664,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9958": {
-  "updated_at": "2026-11-27T00:13:23Z",
-  "kind": "canvas_item",
-  "course": "ST",
-  "title": "Group Assignment 3: Resources and capabilities",
-  "summary": "Submit a 2-page group report on KSFs, value proposition, strategy, and advantage."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28445": {
   "updated_at": "2026-11-27T05:18:39Z",
   "kind": "page",
@@ -1726,13 +1719,6 @@
     "note": ""
    }
   ]
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9963": {
-  "updated_at": "2026-11-29T23:48:11Z",
-  "kind": "canvas_item",
-  "course": "DAB",
-  "title": "GoodBelly Online Poll",
-  "summary": ""
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6311": {
   "updated_at": "d41d8cd98f00b204e9800998ecf8427e",
@@ -2247,5 +2233,44 @@
   "course": "LD",
   "title": "Session 12  Final Asessment",
   "summary": "Revise your Portfolio based on feedback and submit the final version."
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/10004": {
+  "updated_at": "2026-12-15T07:21:08Z",
+  "kind": "canvas_item",
+  "course": "IW",
+  "title": "FINAL EXAM",
+  "summary": ""
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27605": {
+  "updated_at": "2026-12-15T05:22:21Z",
+  "kind": "page",
+  "course": "IW",
+  "title": "TUESDAY 15 DECEMBER 2026 | SESSION 12 | FINAL EXAM",
+  "items": [
+   {
+    "title": "Final Exam",
+    "type": "exam",
+    "due": "2026-12-15T14:00:00+09:00",
+    "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/10004",
+    "summary": "Attend the final exam; the exam task will be advised at the start of the session.",
+    "note": ""
+   }
+  ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28450": {
+  "updated_at": "2026-12-15T03:13:17Z",
+  "kind": "page",
+  "course": "CF",
+  "title": " Final Examination (Part 2) AY2026",
+  "items": [
+   {
+    "title": "Final Examination (Part 2) AY2026",
+    "type": "exam",
+    "due": "2026-12-15T09:00:00+09:00",
+    "url": null,
+    "summary": "Take the final examination (Part 2) for the course.",
+    "note": ""
+   }
+  ]
  }
 }

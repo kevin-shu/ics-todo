@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-14T10:09:33+00:00",
+ "generated_at": "2026-12-15T10:09:34+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9963",
-   "course": "DAB",
-   "title": "GoodBelly Online Poll",
-   "type": "assignment",
-   "due": "2026-11-29T22:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9963",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-26T10:10:43+00:00"
-  },
-  {
-   "id": "canvas:assignment:9958",
-   "course": "ST",
-   "title": "Group Assignment 3: Resources and capabilities",
-   "type": "assignment",
-   "due": "2026-11-30T08:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9958",
-   "source": "canvas",
-   "summary": "Submit a 2-page group report on KSFs, value proposition, strategy, and advantage.",
-   "first_seen": "2026-11-24T10:11:19+00:00"
-  },
   {
    "id": "canvas:assignment:9915",
    "course": "LD",
@@ -132,6 +110,17 @@
    "source": "canvas",
    "summary": "Submit the final exam answers based on the Compass Maritime Services case.",
    "first_seen": "2026-12-11T10:10:48+00:00"
+  },
+  {
+   "id": "canvas:assignment:10004",
+   "course": "IW",
+   "title": "FINAL EXAM",
+   "type": "assignment",
+   "due": "2026-12-15T08:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/assignments/10004",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-12-15T10:09:34+00:00"
   },
   {
    "id": "canvas:assignment:9917",
@@ -2004,6 +1993,20 @@
    "first_seen": "2026-11-26T10:10:43+00:00"
   },
   {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493#goodbellyonlinepoll",
+   "course": "DAB",
+   "title": "GoodBelly Online Poll",
+   "type": "assignment",
+   "due": "2026-11-30T07:00:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9963",
+   "summary": "Complete the GoodBelly online poll before 7:00 a.m. on November 30.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28493",
+   "source_title": "SESSION 8 | Regression Analysis | GoodBelly",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-15T10:09:34+00:00"
+  },
+  {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28335#prepgrantchapter8industryevolutionandstrategicchange",
    "course": "ST",
    "title": "Prep: Grant, Chapter 8 – Industry Evolution and Strategic Change",
@@ -2352,6 +2355,42 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-13T10:10:01+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28450#finalexaminationpart2ay2026",
+   "course": "CF",
+   "title": "Final Examination (Part 2) AY2026",
+   "type": "exam",
+   "due": "2026-12-15T09:00:00+09:00",
+   "url": null,
+   "summary": "Take the final examination (Part 2) for the course.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28450",
+   "source_title": " Final Examination (Part 2) AY2026",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-15T10:09:34+00:00"
+  },
+  {
+   "id": "canvas:assignment:9963",
+   "course": "DAB",
+   "title": "GoodBelly Online Poll",
+   "type": "assignment",
+   "due": "2026-11-29T22:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9963",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-26T10:10:43+00:00"
+  },
+  {
+   "id": "canvas:assignment:9958",
+   "course": "ST",
+   "title": "Group Assignment 3: Resources and capabilities",
+   "type": "assignment",
+   "due": "2026-11-30T08:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9958",
+   "source": "canvas",
+   "summary": "Submit a 2-page group report on KSFs, value proposition, strategy, and advantage.",
+   "first_seen": "2026-11-24T10:11:19+00:00"
   },
   {
    "id": "canvas:assignment:9951",
