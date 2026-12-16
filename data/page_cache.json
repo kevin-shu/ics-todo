@@ -1815,13 +1815,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9915": {
-  "updated_at": "2026-12-03T03:06:18Z",
-  "kind": "canvas_item",
-  "course": "LD",
-  "title": "Session 9  Weekly Reflection",
-  "summary": "Submit the Session 9 weekly reflection using the provided template by Tuesday."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1381/modules/items/28336": {
   "updated_at": "2026-12-04T03:13:21Z",
   "kind": "page",
@@ -2272,5 +2265,12 @@
     "note": ""
    }
   ]
+ },
+ "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/10005": {
+  "updated_at": "2026-12-16T02:03:04Z",
+  "kind": "canvas_item",
+  "course": "ST",
+  "title": "Peer evaluation",
+  "summary": "Fill out and submit the group peer evaluation by Dec 18."
  }
 }

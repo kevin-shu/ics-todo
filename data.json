@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-15T10:09:34+00:00",
+ "generated_at": "2026-12-16T10:09:12+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9915",
-   "course": "LD",
-   "title": "Session 9  Weekly Reflection",
-   "type": "assignment",
-   "due": "2026-12-01T14:59:59Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9915",
-   "source": "canvas",
-   "summary": "Submit the Session 9 weekly reflection using the provided template by Tuesday.",
-   "first_seen": "2026-11-27T10:10:32+00:00"
-  },
   {
    "id": "canvas:quiz:6311",
    "course": "IW",
@@ -132,6 +121,17 @@
    "source": "canvas",
    "summary": "Write a weekly reflection on this week's theme, Integrity, using the usual template.",
    "first_seen": "2026-12-07T10:11:38+00:00"
+  },
+  {
+   "id": "canvas:assignment:10005",
+   "course": "ST",
+   "title": "Peer evaluation",
+   "type": "assignment",
+   "due": "2026-12-18T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/10005",
+   "source": "canvas",
+   "summary": "Fill out and submit the group peer evaluation by Dec 18.",
+   "first_seen": "2026-12-16T10:09:12+00:00"
   },
   {
    "id": "canvas:assignment:9998",
@@ -2369,6 +2369,17 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-15T10:09:34+00:00"
+  },
+  {
+   "id": "canvas:assignment:9915",
+   "course": "LD",
+   "title": "Session 9  Weekly Reflection",
+   "type": "assignment",
+   "due": "2026-12-01T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9915",
+   "source": "canvas",
+   "summary": "Submit the Session 9 weekly reflection using the provided template by Tuesday.",
+   "first_seen": "2026-11-27T10:10:32+00:00"
   },
   {
    "id": "canvas:assignment:9963",
