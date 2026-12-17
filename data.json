@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-16T10:09:12+00:00",
+ "generated_at": "2026-12-17T10:04:32+00:00",
  "items": [
-  {
-   "id": "canvas:quiz:6311",
-   "course": "IW",
-   "title": "[F 26-27] IW Session 11 Pre-session survey",
-   "type": "quiz",
-   "due": "2026-12-01T23:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6311",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-26T10:10:43+00:00"
-  },
-  {
-   "id": "canvas:assignment:9952",
-   "course": "CF",
-   "title": "Written Assignment No.2 (Due: 23:59, December 2, Wednesday) (PDF File Only)",
-   "type": "assignment",
-   "due": "2026-12-02T14:59:59Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9952",
-   "source": "canvas",
-   "summary": "Submit your answers to Written Assignment No.2 as a PDF file.",
-   "first_seen": "2026-11-22T10:10:04+00:00"
-  },
   {
    "id": "canvas:assignment:9985",
    "course": "DAB",
@@ -409,6 +387,20 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-09-23T23:56:12+00:00"
+  },
+  {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27594#presessionsurvey",
+   "course": "IW",
+   "title": "Pre-session survey",
+   "type": "assignment",
+   "due": "2026-09-23T08:00:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6255",
+   "summary": "Complete the pre-session survey before the deadline.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27594",
+   "source_title": "WEDNESDAY 23 SEPTEMBER 2026 | SESSION 1 | THE BUSINESS CASE FOR EFFECTIVE WRITING",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-17T10:04:32+00:00"
   },
   {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1377/modules/items/27594#postsessionassignmentthebusinesscaseforeffectivewriting",
@@ -2369,6 +2361,28 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-15T10:09:34+00:00"
+  },
+  {
+   "id": "canvas:quiz:6311",
+   "course": "IW",
+   "title": "[F 26-27] IW Session 11 Pre-session survey",
+   "type": "quiz",
+   "due": "2026-12-01T23:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1377/quizzes/6311",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-26T10:10:43+00:00"
+  },
+  {
+   "id": "canvas:assignment:9952",
+   "course": "CF",
+   "title": "Written Assignment No.2 (Due: 23:59, December 2, Wednesday) (PDF File Only)",
+   "type": "assignment",
+   "due": "2026-12-02T14:59:59Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1382/assignments/9952",
+   "source": "canvas",
+   "summary": "Submit your answers to Written Assignment No.2 as a PDF file.",
+   "first_seen": "2026-11-22T10:10:04+00:00"
   },
   {
    "id": "canvas:assignment:9915",
