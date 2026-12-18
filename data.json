@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-17T10:04:32+00:00",
+ "generated_at": "2026-12-18T10:04:03+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9985",
-   "course": "DAB",
-   "title": "Store24 (A) Online Poll",
-   "type": "assignment",
-   "due": "2026-12-02T22:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-11-30T10:10:57+00:00"
-  },
   {
    "id": "canvas:assignment:9986",
    "course": "DAB",
@@ -2083,6 +2072,20 @@
    "first_seen": "2026-11-30T10:10:57+00:00"
   },
   {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494#completestore24aonlinepoll",
+   "course": "DAB",
+   "title": "Complete Store24 (A) Online Poll",
+   "type": "task",
+   "due": "2026-12-03T07:00:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985",
+   "summary": "Complete the Store24 (A) online poll before class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28494",
+   "source_title": "SESSION 9 | Regression Analysis | Store24 (A)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-18T10:04:03+00:00"
+  },
+  {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28542#prepcaseedgcombmetalsa",
    "course": "DAB",
    "title": "Prep: Case – Edgcomb Metals (A)",
@@ -2361,6 +2364,17 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-15T10:09:34+00:00"
+  },
+  {
+   "id": "canvas:assignment:9985",
+   "course": "DAB",
+   "title": "Store24 (A) Online Poll",
+   "type": "assignment",
+   "due": "2026-12-02T22:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9985",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-11-30T10:10:57+00:00"
   },
   {
    "id": "canvas:quiz:6311",
