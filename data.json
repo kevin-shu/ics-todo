@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-21T10:04:24+00:00",
+ "generated_at": "2026-12-22T10:03:59+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:9986",
-   "course": "DAB",
-   "title": "Edgcomb Metal (A) Online Poll",
-   "type": "assignment",
-   "due": "2026-12-06T22:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-12-01T10:11:08+00:00"
-  },
   {
    "id": "canvas:assignment:9923",
    "course": "ST",
@@ -2364,6 +2353,17 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-15T10:09:34+00:00"
+  },
+  {
+   "id": "canvas:assignment:9986",
+   "course": "DAB",
+   "title": "Edgcomb Metal (A) Online Poll",
+   "type": "assignment",
+   "due": "2026-12-06T22:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/9986",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-12-01T10:11:08+00:00"
   },
   {
    "id": "canvas:assignment:9985",
