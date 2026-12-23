@@ -1897,13 +1897,6 @@
    }
   ]
  },
- "https://canvas.ics.hit-u.ac.jp/courses/1387/assignments/9916": {
-  "updated_at": "2026-12-04T14:08:35Z",
-  "kind": "canvas_item",
-  "course": "LD",
-  "title": "Session 10 Weekly Reflection",
-  "summary": "Submit the weekly reflection by Tuesday."
- },
  "https://canvas.ics.hit-u.ac.jp/courses/1387/modules/items/28470": {
   "updated_at": "2026-12-05T12:17:48Z",
   "kind": "page",
@@ -2122,20 +2115,6 @@
     "note": ""
    }
   ]
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9923": {
-  "updated_at": "2026-12-08T22:08:39Z",
-  "kind": "canvas_item",
-  "course": "ST",
-  "title": "Group Presentations",
-  "summary": "Upload group presentation slides (max 7 minutes) for the group's company."
- },
- "https://canvas.ics.hit-u.ac.jp/courses/1381/assignments/9924": {
-  "updated_at": "2026-12-08T21:58:39Z",
-  "kind": "canvas_item",
-  "course": "ST",
-  "title": "Group Project Reports",
-  "summary": "Upload the group project report (max 20 pages) for the group."
  },
  "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28571": {
   "updated_at": "2026-12-17T00:59:12Z",
