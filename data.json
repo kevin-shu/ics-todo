@@ -1,17 +1,6 @@
 {
- "generated_at": "2026-12-24T10:03:58+00:00",
+ "generated_at": "2026-12-25T10:03:49+00:00",
  "items": [
-  {
-   "id": "canvas:assignment:10000",
-   "course": "DAB",
-   "title": "Global Warming Online Poll",
-   "type": "assignment",
-   "due": "2026-12-09T22:00:00Z",
-   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000",
-   "source": "canvas",
-   "summary": "",
-   "first_seen": "2026-12-07T10:11:38+00:00"
-  },
   {
    "id": "canvas:assignment:10003",
    "course": "DAB",
@@ -2280,6 +2269,20 @@
    "first_seen": "2026-12-07T10:11:38+00:00"
   },
   {
+   "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544#globalwarmingonlinepoll",
+   "course": "DAB",
+   "title": "Global Warming Online Poll",
+   "type": "assignment",
+   "due": "2026-12-10T07:00:00+09:00",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000",
+   "summary": "Complete the online poll on global warming before class.",
+   "source_url": "https://canvas.ics.hit-u.ac.jp/courses/1379/modules/items/28544",
+   "source_title": "SESSION 11 | Time Series Analysis | Global Warming Revisited (A)",
+   "note": "",
+   "source": "page",
+   "first_seen": "2026-12-25T10:03:49+00:00"
+  },
+  {
    "id": "page:https://canvas.ics.hit-u.ac.jp/courses/1382/modules/items/28449#preptextbookbmaech17ch18181183185",
    "course": "CF",
    "title": "Prep: Textbook BMAE Ch.17 & Ch.18 (18-1, 18-3, 18-5)",
@@ -2320,6 +2323,17 @@
    "note": "",
    "source": "page",
    "first_seen": "2026-12-15T10:09:34+00:00"
+  },
+  {
+   "id": "canvas:assignment:10000",
+   "course": "DAB",
+   "title": "Global Warming Online Poll",
+   "type": "assignment",
+   "due": "2026-12-09T22:00:00Z",
+   "url": "https://canvas.ics.hit-u.ac.jp/courses/1379/assignments/10000",
+   "source": "canvas",
+   "summary": "",
+   "first_seen": "2026-12-07T10:11:38+00:00"
   },
   {
    "id": "canvas:assignment:9923",
